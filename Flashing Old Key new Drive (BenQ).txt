@@ -1,0 +1,21 @@
+** How to extract and flash key from old to new drive **
+------EXTRACING OLD BENQ DRIVE MAGIC KEY-------
+- Hook up Original BenQ Drive
+- Go to MTK Flash 32 Tab
+- Hit BenQ Unlock
+- Hit Read
+- Save the "OldKey".Bin File <--- This file contains your OLD BenQ's Key
+
+------SETTING UP NEW MAGIC KEY-----
+- Unplug Original Drive
+- Hook up New BenQ Drive
+- Hit "BenQ Unlock"
+- Go to Firmware Tool 32 Tab
+- Open "OldKey".Bin in the Source <--- This file contains your OLD BenQ's Key
+- Open LTPlus-0442-v3.0 in the Target <-- The most recent firmware that matches your Drive Rev
+- Click "Spoof Source to Target"
+- Click "Save to File"
+- Click "Write"
+- Click under MTK Flash 32 Tab "ATA/Outro Reset"
+
+** THE END **

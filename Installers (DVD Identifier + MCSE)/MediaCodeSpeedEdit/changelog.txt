@@ -1,0 +1,1701 @@
+Media Code Speed Edit by ala42
+
+Changelog        
+
+1.2.0.10 03 Oct 2011
+        - added support for BH12NS35/BH12LS35 1.01
+        - added support for BH12NS38/BH12LS38 1.00
+        - added support for GH24NS70 GN01-06
+        - added support for HL-DT-ST DVD+-RW GU40
+        - added support for HL-DT-ST DVDRAM GU40
+
+        - added support for ATAPI iHAS622 A
+        - added support for ATAPI iHAS624 A
+        - added support for ATAPI iHAS124 B
+        - added support for ATAPI iHAS224 B
+        - added support for ATAPI iHAS424 B
+        - added support for ATAPI iHAS524 B
+        - added support for ATAPI iHAS624 B
+
+        - added support for PIONEER DVD-RW DVR-S17J 1.10
+        - added support for PIONEER DVD-RW DVR-115D 9.06 (Primera)
+        - added support for PIONEER DVD-RW DVR-215D 9.13 (Primera)
+        - added support for PIONEER DVD-RW DVR-216D 9.08 (Primera)
+        
+        - added support for Optiarc DVD RW AD-7280S 1.01
+        - added support for Optiarc DVD RW AD-5260S 1.Z5
+
+
+1.2.0.9 27 Dec 2010
+        - added support for PIONEER DVR-219L 1.01 (QSI DDW-242S clone)
+        - added support for PIONEER DVD-RW DVR-217L 1.09 (S17J)
+        - added support for PIONEER DVD-RW DVR-K16M 1.10
+        - added support for PIONEER DVD-RW DVRTD08A 1.54
+        - added support for PIONEER DVD-RW DVRTD08L 2.54
+        - added support for PIONEER DVD-RW DVRTD08RS 1.06
+        - added support for LG BH10LS30 1.00-09
+        - added support for LG BH10NS30 1.00-09
+        - added support for LG WH10LS30 1.00-A9
+        - added support for LG GU10N MX05-01
+        - added support for TSSTcorpCDDVDW TS-U633F SC00
+        
+
+1.2.0.8 28 Aug 2010
+        - added read only support for ATAPI iHBS112 2
+        - added read only support for ATAPI iHBS212 2
+        - fixed support for TSSTcorpCDDVDW TS-H653G that was lost somehow
+        - added support for TSSTcorpDVD+-RW TS-H653G DW10 (Dell clone)
+        - added support for LG GT30N LE10/LG10/LT10
+        
+        - fixed support for NEC 2500/2510/3500/3530/3540
+        - added support for Optiarc DVD RW AD-7260S 1.01
+        - added support for Optiarc DVD RW AD-7261S 1.01
+        - added support for Optiarc DVD RW AD-7263S 1.01
+        - added support for ATAPI DVD A DH24AYS (Nec 724x clone)
+        - added support for ATAPI DVD A DH24AYL (Nec 724x clone)
+        - added support for PLDS DVD A DH24AYS (Nec 724x clone)
+        - added support for ATAPI iHAS124 Y (Nec 724x clone)
+        - added support for ATAPI iHAS224 Y (Nec 724x clone)
+        - added support for ATAPI iHAS324 Y (Nec 724x clone)
+        - added support for ATAPI iHAS424 Y (Nec 724x clone)
+        - added support for SONY DVD RW DRU-875S (Nec 724x clone)
+        - added support for Optiarc DVD RW AD-5240S
+        - added support for Optiarc DVD RW AD-5540A
+        - added support for OPTIARC DVD RW AD-5680H
+        - added support for Optiarc DVD RW AD-7230S
+        - added support for Optiarc DVD+-RW AD-7230S
+        - added support for Optiarc DVD RW AD-7700S
+        - added support for Optiarc DVD RW AD-7703S
+        
+        
+1.2.0.7 25 Apr 2010
+        - fixed RPC1 patch for PIONEER DVD-RW DVR-116/216 1.10 firmwares
+          Had to disable the extra code Pioneer added in the RPC handling
+          of 1.10 firmware to get the standard RPC1 patch running.
+
+        - added support for LG BH12NS30 EL00
+        - added support for LG HL-DT-STDVD+-RW GH30N A103
+        - added support for LG HL-DT-ST DVD+-RW GH50N B103 (LG GH24NS50 clone)
+        - fixed LG GT10N 1.06 RPC1 support
+        - added support for LG GT30N ASS2
+        - added support for LG DVD+-RW GX10N_ A106-02 (Dell)
+        - added support for LG DVD+-RW GX15N A206-02 (Dell)
+
+        - added support for ATAPI   iHAS324   B     AL12
+        - added support for ATAPI   BD  E  DH8E2L
+        - added support for hp      BD  B  DH8E2L
+
+        - added support for TSSTcorpCDDVDW TS-T633C SC01
+        - added support for TSSTcorpAA-ES0PN21      SC00
+        - verified support for TSSTcorpCDDVDW SH-S243N SB00
+        - added read only support for SAMSUNG DVDWBD SH-B083A SB00
+        - added read only support for SAMSUNG DVDWBD SH-B083L SB00
+        - added read only support for TSSTcorpDVDWBD SN-B043A SB00
+        - added read only support for TSSTcorpDVDWBD SN-B043L SB00
+        - added read only support for TSSTcorpDVDWBD TS-LB23A SC00
+        - reenabled TSSTcorpCDDVDW SH-S223 support lost in V1.2.0.6
+
+        
+1.2.0.6 21 Mar 2010
+        - added support for PIONEER DVD-RW DVR-116/216 1.10 firmwares
+        - added support for PIONEER DVD-RW DVR-117J/DJ/217J/DJ 1.08 firmwares
+          not tested yet
+        - added support for PIONEER DVD-RW DVR-217L 1.08 firmwares
+
+        - added support for HL-DT-ST BDDVDRW CH10NS20 1.00, UH10NS20 1.00
+          including DVD/BD riplock and RPC2 AutoReset patch
+          no display of media codes yet
+        - added support for HL-DT-ST DVDRAM GT20N
+        - fixed problem with LG GSA-4167 DL13 read speed patch
+        
+        - fixed problem with NEC firmware files containing two firmwares
+        - added support for Optiarc DVD RW AD-7540A 1.A8 Nov19,2007
+        - added support for TSSTcorpCDDVDW SE-T084P TS00
+        - added support for TSSTcorpDVD+-RW TS-T633A DW20
+        - added support for MOSER BAER DH-20A4P 9M75 (Liteon DH-20A4P clone)
+        
+        
+1.2.0.5 17 Nov 2009
+        - fixed crash bug occuring when loading .exe files having bad headers
+        
+        
+1.2.0.4 15 Nov 2009
+        - added support for HL-DT-ST DVDRAM GE20LU11 CL01
+        - added support for HL-DT-ST DVDRAM GE20NU11 CN01
+        - added support for HL-DT-ST DVDRAM GH24LS50 YP01
+        - added support for HL-DT-ST DVDRAM GH24NS50 XP01
+        - added support for HL-DT-ST DVDRAM GP08NU20 1.01
+        - added support for LG GA10 1.03
+        - added support for LG GA11 1.01
+        - added support for BD-RE BH10NS30 EL00
+        - added support for BD-RE CH08LS10 2.00
+        - added support for BD-RE CH08NS10 2.00
+        - verified support for BD-RE WH08LS20 1.00
+
+        - added support for Optiarc DVD RW AD-7243S 1.02
+        - added support for Optiarc DVD RW AD-7910S 1.D0
+        - added support for Optiarc DVD RW AD-7633A 1.00
+        - added support for OPTIARC DVD RW AD-5670S 2AHI (Apple)
+        - added support for OPTIARC DVD RW AD-5670S 2AHH (Apple)
+        - added support for OPTIARC DVD RW AD-5960S 1APG (Apple)
+        - added support for SONY DVD RW DRU-842A 1.60 (Optiarc AD-7200A clone)
+        - added support for PLEXTOR DVDR PX-820SA 1.00 (Optiarc AD-7200S clone)
+        - added support for SONY DVD RW DRU-870S 1.60 (Optiarc AD-7240S clone)
+
+        - added support for Liteon SlimtypeeTAU108 1 EL04
+        - added support for Liteon SlimtypeeTAU208 1 FL04
+        
+        - added support for TSSTcorpCDDVDW SE-S084C SB00
+        - added support for TSSTcorpCDDVDW SN-T083C SB00
+        - added support for TSSTcorpCDDVDW SH-S243D SB00        
+          display for 18x-24x MIDs is probably not correct, RPC1 patch available
+          
+        - added support for QSI DVD RW DDW-241  1.02
+          including RPC1 patch
+        - added support for QSI DVD RW DDW-241S 1.02
+          including RPC1 patch
+        - added support for PIONEER DVD-RW  DVR-118L (QSI DDW-241 clone)
+        - added support for PIONEER DVD-RW  DVR-218L (QSI DDW-241S clone)
+        
+        Internal changes
+        - added homepage html file to release package including supported drive list
+        - help menu now opens html file instead of message window
+        - removed supported drives from change log file
+
+
+1.2.0.3 12 Aug 2009
+        - fixed crash bug loading Liteon stock .exe files introduced in V1.2.0.2
+        - fixed bug preventing MID swapping on Optiarc 7240/7241 drives
+
+
+1.2.0.2 09 Aug 2009
+        - added support for Liteon ATAPI iHES108 2 7L07
+          including BD DL read speed patch allowing 8x read speed         
+        - added support for Liteon ATAPI iHES208 2 8L08, 8L09
+          including BD DL read speed patch allowing 8x read speed  
+          
+        - added support for Liteon 
+          ATAPI   DVD A  DH16AAL  LP55
+          ATAPI   DVD A  DH16AAS  JP55
+          ATAPI   DVD A  DH22A8H  VP52
+          ATAPI   DVD A  DH22A8L  4P52
+          ATAPI   DVD A  DH22A8P  UP53
+          ATAPI   DVD A  DH22A8S  3P56
+          ATAPI   DVD A  DH22A9H  WP5B, WP5D
+          ATAPI   DVD A  DH22A9P  6P55
+          ATAPI   DVD A  DH24AAL  ZP5A
+          ATAPI   DVD A  DH24AAS  BP5A
+          ATAPI   iHAP122   9     6L09
+          ATAPI   iHAP222   9     WL0D
+          ATAPI   iHAP322   9     6L19
+          ATAPI   iHAP422   9     WL1B, WL1C
+          ATAPI   iHAS122   A     DL0A
+          ATAPI   iHAS124   A     BL0A
+          ATAPI   iHAS222   A     EL0A
+          ATAPI   iHAS224   A     ZL0A
+          ATAPI   iHAS324   A     BL1H
+          ATAPI   iHAS422   A     EL1A
+          ATAPI   iHAS424   A     ZL1F
+          
+        You need unscrambled .bin or .exe firmware files for above Liteon drives.
+
+        - added support for LG GH22LP20 1.04, GH22NP20 1.04
+        - added support for LG GH22LS30 1.03, GH22NS30 1.03
+        - added support for LG GS23N SB00
+        - added support for LG GT10N 1.06
+        - added support for LG GH22LS50 TL01, GH22NS50 TN01
+          Support for read speed and RPC2 patch 
+          Media list is currently not available.
+
+        - added support for Optiarc DVD RW AD-7241S 1.01
+          looks like the Optiarc DVD RW AD-7240S support was already added
+          in a previous release
+        - added support for TSSTcorpCDDVDW TS-H653G SB00
+        - added support for TSSTcorpDVD+-RW TS-U633
+
+
+1.2.0.1 20 Jun 2009
+        - added support for PIONEER DVD-RW DVR-117F/217L 1.07 firmwares
+          Bitset and RPC1 patches are available.
+          Read speed patch allows 16x reading of 8x +R/-R media.          
+          Pressed DL media read at 6.9x start, 16x max speed.
+        - added support for PIONEER DVD-RW DVR-216R 1.06 firmware
+
+        - added read only support for ASUS DRW-24B1ST 1.00 (iHAP124/iHAS124 clone)
+        - added read only support for HP DVD Writer 1260dKH23 (iHAP124/iHAS124 clone)
+
+
+1.2.0.0  7 Jun 2009
+        Higher read speeds for LG BD drives
+        - added LG BH08LS20/BH08NS20 support for DVD riplock, BD riplock
+          and read speed patch, RPC2 patches.
+          Media list is currently not available.
+        - added BD DL read speed patch for LG GGW-H20x/GGC-H20x drives
+          BD-R DL and BD-ROM DL read speed is increased from 5x to 6x,
+          saving ~12 minutes for a full rip. No BD-RE patch yet.
+        - added BD-RE read speed patch for BH08 drives
+          BD-RE SL and BD-RE DL read speed is increased from 4.8x to 8x,
+          6x read speed is also available
+        - added BD riplock patch for LG GGW-H20x/GGC-H20x/BH08xS20
+          BD video disks are locked at 4.8x with the original firmware.
+          Together with the other patches you get 6x read speed on the
+          GGW-H20x/GGC-H20x and 8x read speed on the BH08.          
+        Thanks to MegaDETH, nekrosoft13, zevia, zhadoom for the tests.
+        
+        - modified LG RPC2 Auto Reset patch to set change counter to 5 when 
+          it is 0. This revives drives with all 5 changes done.
+        - added support for LG GSA-T50L
+        - fixed bug in GSA-H1x increase read speed patch probably introduced 
+          in V1.1.0.17
+          Thanks to HM01 for reporting the problem.           
+        - fixed bug disabling the LG GSA-4163 read speed patch
+          Thanks to d3praved for reporting the problem.
+
+        - added read only support for Liteon ATAPI iHAS324
+        - added read only support for ASUS DRW-24B1S/ST (iHAP324/iHAS324 clone)
+        - added support for Samsung TSSTcorpCDDVDW SH-S223B/L SB01
+        - added support for Samsung TSSTcorpCDDVDW TS-H653R SC00
+        - added support for Samsung TSSTcorpCDDVDW TS-H663B JY00, TG00 
+        
+        
+1.1.0.22 30 Mar 2009
+        - added support for LG GH22NS40 NL01, GH22LS40 LL01     
+        - added support for LG GSA-T50N
+        - fixed problem swapping DL media on LG GH22xx20/GH22xx30
+          Thanks to zhadoom for reporting the problem and for the tests.
+        - added riplock patch for LG GSA-T40N
+        - added riplock patch for LG GS21N
+        - added GH20<->GE20 crossflash support
+        - forgot to mention LG GE20LU10 support in previous release
+        
+        - added RPC1 patch for ASUS DRW-1612, DRW-1814, DRW-2014 firmwares
+
+        - added support for Buffalo PIONEER DVD-RW DVR-116L/216L 8.09 firmwares
+
+        - added support for ASUS DRW-22B1S/ST (iHAP322/iHAS322 clone)
+        - added support for ASUS DRW-22B1LT (iHAS422 clone)
+        - added support for MSI ATAPI DVD A  DH22A8S (iHAS322 clone)
+        - added support for SONY DVD RW DRU-860S/865S 1.62 (iHAS322/422 clone)
+        - added support for Optiarc DVD RW AD-7221S 1.00 (iHAS422 clone)
+
+        - added unpack instructions for ASUS UPX packed firmwares
+        - added unpack instructions for Pioneer WinRAR SFX packed firmwares
+        - added unpack instructions for Samsung Zip packed firmwares
+
+
+1.1.0.21 31 Dec 2008
+        - extended crossflash feature for GGW-H20 firmwares to be used
+          on GBW-H20 and BE06LU10/BE06LU11 drives 
+          Looks like LG forgot to support these drives.
+          GBW-H20 crossflash is not tested yet.
+        - added support for LG GSA-T30N        
+        - added support for LG GSA-U20N, no read speed patch yet
+
+        - added support for ASUS DRW-20B1L/LT (iHAP220/iHAS220 clone)
+        - added support for PLDS DW205 (iHAS120 clone)
+        - added support for PX-806SA (iHAS120 clone)
+        - added support for PX-850A (iHAP322 clone)
+        - fixed problem with iHAS120 write speed display with newer firmwares
+
+        - added support for new NEC two in one firmware files (720x drives)
+        - added support for SONY DVD RW DRU-V204A 1.06 (Nec 7200A clone)
+        - added support for Optiarc DVD RW AD-5590A 1.05
+        - added support for Optiarc DVD RW AD-7220S 1.01 (iHAS322 clone)
+
+        - added support for TSSTcorpCDDVDW TS-H653Q SC01
+        - removed wrong RICOHJPN D01 entry on some Pioneer firmwares
+        
+
+1.1.0.20 13 Nov 2008
+        - added support for PIONEER DVD-RW DVR-116x/A16x/216x/S16x 1.09
+        - added support for PIONEER DVD-RW DVR-115x/A15x/215x/S15x 1.22
+        - added support for PIONEER DVD-RW DVR-112x/A12x/212x/S12J 1.28
+          Thanks to Bob, cantankerous, NewFish, PumaUK for the tests       
+        - added support for PIONEER DVD-RW DVR-K06 1.05
+          Thanks to jojo2 for the tests
+        
+        - added support for LG GH22NP20/GH22LP20
+          Thanks to zhadoom for the tests
+        - added crossflash feature for GGW-H20 firmwares
+        - fixed checksum issue with LG H5x firmwares
+        - fixed read speed patch issue with LG GGC/GGW H20x drives
+
+        
+1.1.0.19 09 Nov 2008
+        - added support for Liteon ATAPI iHAP122 UL02
+        - added support for Liteon ATAPI iHAP222 VL02
+        - added support for Liteon ATAPI iHAP322 UL15
+        - added support for Liteon ATAPI iHAP422 VL14
+        - added support for Liteon ATAPI iHAS122
+        - added support for Liteon ATAPI iHAS222 4L01
+        - added support for Liteon ATAPI iHAS322
+        - added support for Liteon ATAPI iHAS422 4L11
+
+        - added support for TSSTcorpCDDVDW SH-S222A SB00/SA00/IA00
+        - added support for TSSTcorpCDDVDW SH-S222L SB00
+
+        - added support for LG GH22LS30/GH22NS30
+          RPC1 patch is not tested yet
+        - added support for LG GS21N SA14
+        - added support for LG GSA-T40N JW02
+        - verified support for LG H50N/L 1.03, H54N/L 1.03, H55N/L 1.06
+
+
+1.1.0.18 03 Aug 2008
+        - added support for PIONEER DVD-RW DVR-116x/A16x/216x/S16x 1.06
+          Bitset, RPC1 and flasher patches are available.
+          Read speed patch allows 16x reading of 8x +R/-R media.          
+          Sorry, forgot to let test the next patch...
+          Pressed DL and +-RW/RDL media should read at 6.9x start, 
+          16x max speed, which might be too fast. Feedback is welcome.
+
+        - added full support for LG GGC-H20N/L and LG GGW-H20N/L,
+          including RPC2 auto reset and riplock patch
+        - fixed LG GSA-H58N riplock patch
+
+
+1.1.0.17 13 Jul 2008
+        - added support for TSSTcorpCDDVDW SE-S224Q TS00
+        - added support for TSSTcorpCDDVDW SN-T083A SB00
+        - added support for TSSTcorpDVD+-RW TS-H653B D300 (Dell SH-S203B clone)
+        - added support for TSSTcorpCDDVDW TS-H653N
+        - added support for TSSTcorpDVD+-RW TS-H653A D500 (Dell SH-S183A clone)
+        - fixed TSSTcorpCDDVDW SH-S223F/Q write speed display
+
+        - added decrease DVD read speed patch for LG drives to be used as
+          replacement drives in stand alone recorder, e.g. LG RH177, RH188
+          GSA-H1x/H4x/H6x/GH20 firmwares: read speed is 2x-6x
+          GSA-H2x/H3x/H5x/H7x  firmwares: read speed is 3.4x-8x
+          The SATA drives in this list can not be used in stand alone devices.
+        - added LG GSA-E40x@H4nx crossflash option
+        - added LG GSA-H55x@H50x crossflash option
+        - added LG GSA-S10N crossflash option
+        - added LG GMA-4082N RPC2 auto reset patch
+
+        - added support for SONY DVD RW DRU-190S 1.62 (Liteon DH20A3S) clone
+        - added support for SONY DVD RW DRU-190A 1.65 (Liteon DH20A3P) clone
+
+        - added support for PLEXTOR DVDR PX-810SA 1.01 (Pioneer 212 clone)
+        
+
+1.1.0.16 02 May 2008
+        - added support for TSSTcorpCDDVDW SH-S223F/Q SB00
+        - added support for TSSTcorpCDDVDW SE-T084M TS00/TD00
+        - added support for SONY DVD RW DRU-840A SS01
+        - added support for TSSTcorpCD/DVDW SH-S162A (NEC clone)
+
+        - added HL-DT-STDVD-RAM GSA-H60@H62 crossflash option          
+        - added support for HL-DT-STDVD-RAM GSA-H54N/L 1.02
+        - added support for HL-DT-STDVD+-RW GSA-H73N C106
+        - verified support for HL-DT-STDVD-RAM GSA-H50N/L 1.02       
+        - fixed overspeed patch problem for LG GH20xS10 xL01 firmwares
+        - fixed bad MID display for LG GH20xS10 xL01 firmwares
+                
+        - added support for ASUS DRW-2014x
+        - added support for PIONEER DVR-113NP/DVR-213NP 1.01 
+          (ASUS DRW-2014x clone)
+        - enabled writing of patched ASUS DRW-16/18/20 firmwares
+          WARNING: the ASUS support is barely tested
+
+        - added support for Liteon ATAPI iHAS120 7L04
+        - fixed bad MID display for NEC 1300, 2510 and 3500 firmwares
+          introduced in V1.1.0.12
+        - removed 12x DL write speed display on Optiarc DVD RW AD-7170A
+          
+        
+1.1.0.15 31 Mar 2008
+        - added support for HL-DT-ST DVDRAM GH20NS10 EL01/GH20LS10 FL01
+        - added support for HL-DT-ST DVD-RAM GSA-H58N 1.03
+        - added auto unpack option for LG H5x flasher package
+        - added HL-DT-STDVD-RAM GSA-E60@H55 crossflash option
+          Warning: Flashing the drive in its USB enclosure can cause
+          major problems. It is alot safer to take the drive out of the 
+          enclosure and flash it while it is connected to a IDE cable.
+        - fixed MKM 03RD30 write speed display for several LG drives
+
+        - added support for LiteOn ATAPI DVD A DH16A4/DH18A4
+        - added support for Optiarc DVD RW AD-7201A/S 1.05
+        - verified support for Optiarc DVD RW AD-719x/720xA/S 1.05
+        
+
+1.1.0.14 03 Feb 2008
+        - added support for PIONEER DVD-RW DVR-115x/A115/215x/S15x
+          Read speed patch allows 16x reading of 8x +R/-R media.          
+          Pressed DL and +-RW/RDL media are read at 6.9x start, 
+          16x max speed, which might be too fast. Feedback is welcome.
+          Bitset,RPC1 and flasher patches are available.
+          Thanks to PumaUK and zebadee for the tests.
+        - added support for PIONEER DVD-RW  DVR-K16 1.42/1.44
+          Thanks to cvs for the 1.44 tests
+
+        - added read only support for LG GGC-H20N/L and LG GGW-H20N/L,
+          including BD media support
+          
+        - added support for TSSTcorpCDDVDW SH-S203S/SE-S204S TS00
+        - added support for TSSTcorpCDDVDW SN-S083A/L SB00
+        - added support for TSSTcorpCDDVDW TS-H653D TG00
+
+
+1.1.0.13 03 Jan 2008
+        - added support for HL-DT-ST DVDRAM GH20LS10 FL00
+          Thanks to 2601 for the tests.
+        - added HL-DT-STDVD-RAM GSA-H55x 1.05 RPC1 patch
+          Thanks to dirtbiker for the tests.
+        - added riplock patch for GSA-T20N/T21N
+          Thanks to tiberia for the tests.
+        - enabled LG GSA-H55@H50 crossflash
+        - changed drive id display for some Renesas firmwares to contain
+          real drive name and firmware date
+
+        - added support for Buffalo PIONEER DVD-RW DVR-112x/212 8.25 firmware
+          and flasher, including RPC1 patch
+          Thanks to PumaUK for the test.          
+        - Thanks to DVD-VIP for testing the Pioneer K15 1.17 bitset patch
+
+        - added support for Optiarc DVD RW AD-5200A, 7200A/S, 7203A/S 1.01
+
+
+1.1.0.12 08 Dec 2007
+        - added support for Pioneer 112x/212x 1.24 firmwares
+          Thanks to PumaUK for the quick 112 test.
+        - enabled support for Pioneer K15 1.17 firmware (untested)
+        
+        
+1.1.0.11 01 Dec 2007
+        - added support for LG GSA-H62N CL01, including RPC2 autoreset
+          and read speed patch
+          Thanks to macaddict01 for the tests.
+        - added LG GSA-H62N<->H62L crossflash
+        - added LG GSA-H41->H42/H44 crossflash 
+          Thanks to Taroth for the tests.
+        - added LG GSA-T21N support, including RPC2 autoreset patch
+          No read speed patch yet.
+
+        - added Pioneer DVR109x-212x bitsetting support for +R/+RW
+          This patch enables a firmware feature already present in the
+          Pioneer firmwares like the Buffalo firmware does.
+        - removed support for the never released 112/212 8.22 firmwares
+
+        - added support for TSSTcorpCDDVDW SH-S203P SB00
+        - enabled support for Samsung TS-H653L
+
+        - added support for OPTIARC DVD RW AD-5630A 1AHM
+
+
+1.1.0.10 01 Nov 2007
+        - RPC1 patch for LG GSA-H2x/H3x/H5x firmwares was not enabled in the
+          previous release. This patch also supports 4164/4166 firmwares.
+          
+          
+1.1.0.9 28 Oct 2007
+        - added RPC2 auto reset patch for LG GSA-E40x/H4x/S10/T11 firmwares
+          Thanks to TDB for the initial patch and to zhadoom for the tests.
+        - added RPC1 patch for LG GSA-H2x/H3x/H5x firmwares
+          This patch (and also the initial TDB patch) might not work 
+          correctly, more test feedback is welcome.
+          Thanks to TDB for the initial patch and to zhadoom for the tests.
+        - added GSA-H50x@H55x crossflash patch
+          Thanks to 2601 for the test.
+        - GSA-H54L@H55L crossflash was tested by chrizy in the mean time
+        
+        - added RPC1 patch for Samsung SH-S20x, TS-H65x, SH-S18x, SN-S082x,
+          TS-L632x firmwares.
+          Thanks to Mr.Shine for the initial patch and the A3/06 improvement.
+        - fixed +RW speed display for Samsung SH-S20x firmwares
+          Thanks to MrMoody for reporting the problem.
+
+
+1.1.0.8 14 Oct 2007
+        - added read speed patch for PIONEER DVD-RW DVR-111/112/212 drives,
+          increasing +/-R read speed from 12x to 16x, +/-DL/RW from 8x to 12x
+          This patch is not available for 109/110 drives because 16x/12x is
+          a bit too fast for smooth reading on these drives.
+          Special thanks to PumaUK for testing around 20 patch tries.
+          Thanks to C0deKing, gaz, k2g and _chef_ for further tests.
+
+        - added GSA-H54x@H55x crossflash patch
+          GSA-H54L@H55L has not been tested yet.
+          Thanks to ArmoredGuns and lionwes for the tests.
+        - fixed missing +R9 display for GWA-4161B firmwares
+
+        - added support for PHILIPS SPD6004P HP02 (LITE-ON LH-20A1H clone)
+        - added support for BENQ DVD DC DW2050 9B3A
+        - added support for BENQ DVD DC EW200G 6B43 (USB drive)
+        - verified support for ATAPI DVD A DH20A3H YP5W
+        - verified support for ATAPI DVD A DH20A3L EP55
+        - verified support for ATAPI DVD A DH20A3P XP5X
+        - verified support for ATAPI DVD A DH20A3S 9P53       
+        
+        - added support for Samsung 
+          SH-S202J SB01, SH-S202N SB01, SH-S203N SB01, SE-S204N TS00, 
+          TS-H652J KC00, TS-H652N KC00, TS-H653B JY00, TS-H653L SC01, 
+          SH-W163A TS02, TS-L462D SC05
+        - fixed write speed display of fast +R9 for Samsung SH-S20x firmwares
+
+
+1.1.0.7 17 Sep 2007
+        - fixed speed display for DH20Ax drives
+        - verified support for ATAPI DVD A DH20A3H YP5U
+        - verified support for ATAPI DVD A DH20A3L EP53
+        - verified support for ATAPI DVD A DH20A3P XP5T
+        - verified support for ATAPI DVD A DH20A3S 9P52       
+        - added support for Optiarc DVD RW AD-7190A 1.00 (DH20A3P clone)
+        
+        - fixed 18x/20x write speed display for TSSTcorpCDDVDW SH-S20x
+          firmwares
+
+        - added support for LG GSA-S10N A101 (Dell OEM, untested)
+        - added support for PIONEER DVD+-RW DR-K17Y 0.96 (Dell OEM) firmware 
+          and flasher (untested)
+        - added support for additional two bytes in Liggy&Dee NEC firmwares
+
+
+1.1.0.6 12 Aug 2007
+        - added 10x write speed display for -R9 disks
+
+        - added support for PIONEER DVD-RW DVR-112x 1.22 firmware and flasher
+        - added support for PIONEER DVD-RW DVR-212x 1.22 firmware and flasher
+        Thanks to PumaUK for the tests.
+
+        - added write support for TSSTcorpCDDVDW SH-S203 firmwares
+        Thanks to pinto2 for the tests.
+        - added write support for TSSTcorpCDDVDW SH-S202 firmwares
+        Thanks to alan1476 for the tests.
+        - fixed +-R9 write speed display for TSSTcorpCDDVDW SH-S202 firmwares
+        
+        - fixed bug introduced in 1.1.0.4 that removed LG GSA-H42 crossflash 
+          feature        
+
+
+1.1.0.5 07 Aug 2007
+        - fixed bug introduced in 1.1.0.4 causing crash when loading files
+          smaller 800k, e.g. Pioneer firmware flasher
+        Thanks to juanaltamira for reporting the problem.
+
+
+1.1.0.4 04 Aug 2007
+        LG H50x/H55x
+        - added patch for the H50/H55 flasher to allow flashing .bin files
+          The patched flasher does not autostart flashing anymore, so
+          the .bin firmware file can be selected.
+          To apply the patch, load the flasher with MCSE, click the
+          "enable standalone flasher" checkbox and save the patched flasher.
+        - added checksum calculation for H5x firmwares to be compatible
+          to the patched flasher
+        - fixed write speed display
+        - added lossless strategy swapping
+        - enhanced riplock patch to be compatible with H55x 1.02 firmwares
+        H50x patches are not tested yet on real drives.
+        Thanks to Ginawild, faberryman and KLR001  for the tests.
+
+        - added support for GSA-T10N TM02 (Medion OEM firmware)
+        Thanks to Peppo for the test.
+        
+        LiteOn drives and clones
+        - added support for ATAPI DVD A DH20A3P XP5D
+        - added support for ATAPI DVD A DH20A1S UX11
+        - verified support for LITE-ON DVDRW LH-16A1S CL03/CL04
+        - verified support for LITE-ON DVDRW LH-16A1P WL08
+        - verified support for LITE-ON DVDRW LH-16W1P SL08
+        - verified support for LITE-ON DVDRW LH-18A1H HL09
+        - verified support for LITE-ON DVDRW LH-18A1P GL0J
+        - verified support for LITE-ON DVDRW LH-20A1H LL0C
+        - verified support for LITE-ON DVDRW LH-20A1P KL0N
+        - verified support for LITE-ON DVDRW LH-20A1S 9L07/9L08
+               
+        NEC
+        - added support for Optiarc DVD RW AD-5170A 1.13
+        - added support for Optiarc DVD RW AD-5170S 1.12 
+        - added support for Optiarc DVD RW AD-7170A 1.04
+        - added support for Optiarc DVD RW AD-7170S 1.02
+        - added support for Optiarc DVD RW AD-7173A 1-03
+        - added support for Optiarc DVD RW AD-7173S 1-02
+
+        Samsung
+        - added support for TSSTcorpCDDVDW SH-S202G SB00
+         +R9/-R9 media is not handeled correctly yet
+        - verified support for TSSTcorpCD/DVDW SH-S183A SB03
+        - verified support for TSSTcorpCD/DVDW SH-S183L SB02
+        - added detection for zipped Samsung flasher files
+        - fixed +RW write speed display for SN-S082D firmwares
+        
+
+1.1.0.3 23 Jun 2007
+        General changes
+        - added BD support
+        - minor changes to gui and media list format
+
+        LiteOn drives and clones
+        - verified support for LITE-ON DVDRW LH-18A1H HL08
+        - verified support for LITE-ON DVDRW LH-18A1P GL0H
+        - verified support for LITE-ON DVDRW LH-20A1H LL0B
+        - verified support for LITE-ON DVDRW LH-20A1S 9L05
+        - added support for AOpen DVDRW 20X20X12X 6A31
+        - added support for BENQ DVD DC DW1810 SB31        
+        - added support for BENQ DVD DC DW2000 6B31
+        - added support for BENQ DVD DC DW2010 (untested)
+        - added support for LITE-ON DVDRW LH-16A1S  CL03
+        - added support for LITE-ON DVDRW LH-16A1P  WL07
+        - added support for Memorex DVD+-RAM 530L v15M64
+        - added support for PBDS DH-16A1L KH1A
+        
+        LG        
+        - added support for HL-DT-STDVD-RAM GSA-H55x 1.01
+          To extract the firmware .bin file from the original flasher package,
+          rename it to .zip and unpack it with winrar.
+        - added read only support for HL-DT-ST BD-RE  GGW-H10N 1.01
+        - added DVD-RAM support for LG Panasonic chipset drives
+          some GWA 4164/4166 firmwares are not correctly supported yet
+        - verified support for HL-DT-STDVD-RAM GSA-H30N1.03
+
+        Pioneer
+        - added support for PIONEER DVD-RW DVR-212x 1.21 firmware
+          and flasher, including RPC1 patch
+          Thanks to juanaltamira for the tests
+        - added support for Buffalo PIONEER DVD-RW DVR-112x/212 8.21 firmware
+          and flasher (untested), including RPC1 patch
+
+        Samsung
+        - added missing 18x MID display for SH-182F firmwares
+        - verified support for TSSTcorpCD/DVDW SH-S182D SB06
+        - verified support for TSSTcorpCD/DVDW SH-S182M SB05
+
+
+1.1.0.2 27 May 2007
+        - added support for PIONEER DVD-RW DVR-112x 1.21 firmware and flasher
+        - added support for PIONEER DVD-RW DVR-212x 1.21 firmware and flasher
+        - added 10x speed display for PIONEER firmwares
+        Thanks to PumaUK for the tests.
+
+        - added read only support for ASUS DRW-1612BLx 1.10
+        - added read only support for ASUS DRW-1814BLx 1.10
+        Thanks to Kanalratte for the support.
+        Original firmware has to be decompressed with upx, e.g.
+          upx -d DRW-1814BLT_FW110.exe
+        
+        - added support for HL-DT-STDVD-RAM GSA-H50x 1.01
+          To extract the firmware .bin file from the original flasher package,
+          rename it to .zip and unpack it with winrar.
+
+        - added support for TSSTcorpCDDVDW SH-S203B SB00
+        - fixed +DL display for GSA-4080 slimline drives
+
+
+1.1.0.1 01 May 2007
+        - added support for PIONEER DVD-RW DVR-112x 1.15
+        - added RPC1 patch for DVR-111 and DVR-112 firmwares
+        - added flasher patch allowing downgrade and 'same to same' flashing
+          for DVR-111 and DVR-112 firmware flasher
+        RPC1 and flasher patch are based on the TDB patches
+        Thanks to TDB and to PumaUK for the tests.
+        
+        - added write support for PIONEER DVD-RW DVR-K05 1.03
+        - added write support for PIONEER DVD-RW DVR-K15 1.11
+
+        - added write support for TSSTcorpCD/DVDW SH-S182x/S183x drives
+          Special thanks to Kanalratte for solving the outer checksum problem.
+          Thanks to rolling56 for the tests.
+
+        - added support for Optiarc DVD RW AD-7543A 1-00
+        - added support for Optiarc DVD RW AD-7630A 1.00
+        - added support for PLEXTOR DVDR   PX-800A  1.00
+
+
+1.1.0.0 06 Apr 2007
+        - fixed crash bug when renaming MIDs of LG 4167-H42 firmwares
+        - added support for LG GSA-H42N RL01, GSA-H42L SL01
+        - added support for LG GSA-H44N RB01, GSA-H44L SB01
+        - added LG GSA-H42 <-> H44 crossflash 
+        - added full support for GSA-T11N A103, including riplock patch
+          Thanks to dreamwraith for the tests.
+        - added firmware date display for LG 4165-H44 firmwares
+        - fixed +R9 renaming for Liteon firmwares
+        - added 12x DVD-RAM write speed display for Pioneer 112 firmwares
+          Thanks to escalator for reminding me of the additional speeds.
+        - GUI improvements
+          - added firmware drag and drop feature
+          - added version info and firmware filename display to window title
+          - added home page hyperlink to about box
+          - added detection for packed .exe files to display a warning
+        - cleaned up table scanner setup
+
+
+1.0.9.10 12 Mar 2007
+        - added support for HL-DT-STDVD-RAM GSA-H30N 1.02
+        - verified support for GSA-H20/22 1.02 firmwares
+        - changed behaviour of crossflash selection box for LG and Benq 1670
+          firmwares to avoid confusion. Box displays no drive name now if
+          the crossflash patch has not been applied.
+        - added H42L@H42N crossflash option for GSA-H42L drives
+          Such a crossflash removes the Lightscribe feature as there
+          is currently no way back because no H42L firmware is available.
+        - added support for GSA-T11N A103
+          Current support is read only, looking for testers.
+        - enabled riplock patch for Pioneer 112 firmwares
+          It is still not absolutely clear if the Buffallo 112 firmwares 
+          have a riplock at all, so it is your choice if you need the patch :)
+          Thanks to Mystere for the tests.
+        - added support for NEC DVD+-RW ND-3650A 108C (Dell OEM)
+        - added read only support for PHILIPS SPD2412T P1.4 (TSST clone)
+        - added read only support for PHILIPS SPD6002T P1.2 (TSST clone)
+
+
+1.0.9.9 20 Feb 2007
+        - read speed and riplock patch for GSA-H42N RJ11 were not enabled in 
+          previous release
+        - added 18x write speed display for PIONEER DVD-RW DVR-112 firmwares
+        
+
+1.0.9.8 19 Feb 2007
+        - added support for GSA-H42N RJ11, including read speed, riplock
+          and crossflash patch
+          Overspeeding 8x -R media does not work
+          Thanks to 2601 for the tests.
+        - added support for GSA-H30L
+          Thanks to GumbyQc for the tests.
+        - added automatic media name padding with blanks when editing
+          or importing media names for LG panasonic chipset firmwares
+        - added crossflash option for GSA-H11N
+        - fixed bug introduced in 1.0.9.7 that took older LG flasher
+          into maintenance mode
+          
+        - added writespeed display for PIONEER DVD-RW DVR-112 firmwares
+
+
+1.0.9.7 04 Feb 2007
+        - added crossflash option for GSA-4165/4167
+        - added crossflash option for GSA-E10x/H10x/H12x
+        - added support for GSA-H10A JL05, GSA-H10L LL12, GSA-H10N JL12
+        - added support for GSA-H12L VL02, GSA-H12N UL02
+          Thanks to PumaUK and Wischmop for the tests.
+
+        - added support for PIONEER DVD-RW DVR-112x 1.09/8.09
+          - no riplock patch yet
+          - no writespeed display yet
+
+        - verified support for LITE-ON DVDRW LH-20A1S 9L02
+        - added support for PHILIPS DVDR1660P1 P1.6
+          Quite old, but requested. Thanks to mciahel for the tests.
+
+          
+1.0.9.6 08 Jan 2007
+        - fixed bug introduced in previous release occuring when renaming
+          MIDs in LG Panasonic chipset firmwares
+
+
+1.0.9.5 07 Jan 2007
+        - improved support for LG Panasonic MN103 chipset drives
+          LG 4164/4166/H20/H21/H22/H31
+          - added lossless strategy swapping
+          - write speed information is taken from write strategies now,
+            so it should match reality
+          - added riplock patch
+          currently tested on H22N drives only
+          Special thanks to 2601, crossg, MegaDETH, zhadoom for the tests.
+
+        - fixed loading bug with LG 4163 A105/106 introduced in V1.0.9.4
+        
+        - added support for SONY DVD RW DW-D150A 1.MD (NEC 4570 clone)
+
+
+1.0.9.4 01 Jan 2007
+        - added support for LITE-ON DVDRW SHM-165S6S QS02
+        - added support for LITE-ON DVDRW SH-16A7S WS04   
+        - added support for LITE-ON DVDRW LH-16W1P SL02
+        - added support for LITE-ON DVDRW LH-20A1H LL05
+        - added support for LITE-ON DVDRW LH-20A1P KL02/KL05
+        - verified support for LITE-ON DVDRW LH-18A1H HL05
+        - verified support for LITE-ON DVDRW LH-18A1P GL0C
+
+        - added support for Optiarc DVD+-RW AD-5540A 102C (Dell OEM)
+          write speeds of two MIDs are not displayed correctly
+        - added support for Optiarc DVD RW AD-7540A 1.01
+          write speeds of +RW media is incorrect
+        - added support for Optiarc DVD RW AD-7170S 1.00
+        - verified support for NEC ND-6500 203e/403e
+        - verified support for NEC ND-6650 103d/203d
+        - verified support for Optiarc AD-7170A 1.02b
+        - verified support for NEC ND-7550A K072
+        - verified support for NEC ND-7551A 1-02, 1-P2
+        
+        - added support for PIONEER DVD-RW DVR-112D/L 8.06
+          - riplock patch is supported
+          - no writespeed display yet
+          - current support is read only, I am looking for someone 
+            to test the 112 support
+
+        - added support for HP DVD Writer 640c QS12
+        
+
+1.0.9.3 20 Nov 2006
+        - added support for LITE-ON DVDRW LH-18A1H HL01/HL03
+          Thanks to 2601 for the support.
+        - added support for LITE-ON DVDRW LH-18A1P GL03/GL0B
+        - added support for AOpen DVDRW 18X18X12X (LITE-ON LH-18A1P clone)
+        - added support for BENQ DVD DC DW1800 ZB34 (LITE-ON LH-18A1P clone)
+        
+        - enabled speed display for NEC DVD_RW ND-2500A 1.0B,
+          NEC DVD_RW ND-2510A 2.19, NEC DVD_RW ND-2510A 2.0A
+          some nonsense speed values might be displayed for older firmwares
+
+        - added read only support for GBW-H10N GL04
+          no read speed patch and blue ray media code list yet
+        - added support for HL-DT-STDVD+-RW GSA-H31N B106 (Dell OEM)
+
+        - added support for TSSTcorpCD/DVDW SDR5372V, 
+          thanks to Firestorm for the tests
+        - added support for SONY DVD RW DRU-830A (TSSTcorpCD/DVDW SH-S182D clone)
+        - verified support for TSSTcorpCD/DVDW SH-S182D SB01-SB04
+
+        - added PLEXTOR DVDR PX-751A@BENQ DW1670 crossflash option
+         
+
+1.0.9.2 17 Oct 2006
+        - added support for Pioneer (Buffalo) DVR-111D 8.29, DVR-111L 8.29
+          Thanks to PumaUK for the tests.
+        - fixed wrong 18x write speed display on NEC 6650/6750 firmwares
+        - added support for Optiarc DVD RW AD-5540A 2.01 (untested)
+        - updated automatic test suite
+        
+
+1.0.9.1 02 Oct 2006
+        - fixed incompatibility with the LD Optiarc flasher/firmware package
+        - fixed Optiarc 12x DVD-RAM display
+
+        - enabled lossless strategy swapping of DVD+R9 for 
+          LG 4165/4167/H10/H12 drives
+
+
+1.0.9.0 01 Oct 2006
+        - added basic 18x and 20x write speed support
+        
+        - added support for LG GSA-H12N UJ12, including riplock/read speed
+          patch, 18x speed display and lossless strategy swapping
+        - added lossless strategy swapping for LG 4165/4167/H10/H12 drives
+          This allows changing the write strategy to a faster strategy without
+          loosing the faster strategy. Pervious versions renamed the faster
+          media code so it could not be used anymore.
+        - fixed some incorrect speed displays for LG 4165/4167/H10 drives
+        Thanks to C0deking, dodecahedron, PumaUK and zhadoom for the tests.
+
+
+        - added support for Optiarc drives and clones, including 18x speed 
+          display and lossless strategy swapping
+        - added support for Optiarc DVD RW AD-5170A 1.11 (untested)        
+        - added support for Optiarc DVD RW AD-7170A 1.02 (untested)        
+        - added support for Optiarc DVD RW AD-7173A 1-01
+        - added support for SONY DVD RW AW-G170A (untested)
+        Special thanks to TDB
+        
+        - added read speed patch for BENQ DW1655 BCIB. There is still no
+          editing of the media table possible for BCIB.
+          
+        - added support for SONY DVD+-RW AW-Q160S (untested)
+        - fixed some incorrect 16x speed displays for Samsung TS-552 drives
+
+
+1.0.8.18 10 Sep 2006
+        - added support for PIONEER DVR-111D 1.29, DVR-111 1.29
+          Thanks to PumaUK for the tests.          
+
+        - added support for BENQ DVD DD DW1650 BCIC
+          Thanks to Zachzi for the tests.
+        - verified support for BENQ DVD DC DW1670 1.03
+          Thanks zevia for the tests.
+        - added support for PHILIPS DVDR1648P1 P2.4
+        - added support for PHILIPS DVDR1628P1 Q2.4
+       
+        - added support for HL-DT-STDVD+-RW GSA-H21N A106 (Dell OEM)
+        - added support for HL-DT-STDVDRRW GSA-H20N 1.01
+        - added support for HL-DT-STDVDRRW GSA-H20L S742 (HP OEM)
+        - added support for HL-DT-STDVDRRW GSA-H21L L702 (HP OEM)
+        - added support for HL-DT-STDVDRRW GSA-H21N D700 (HP OEM)
+        - added support for HL-DT-STDVDRRW GSA-4164B 1.03 (Fujitsu OEM)
+        - added support for HL-DT-STDVDRRW GWA-4164B 1.05 (Fujitsu OEM)
+
+        - verified support for Liteon SHM-165H6S HS0E, SHW-160H6S CS08, 
+          SHM-160P6S PS0B, SONY DVD RW DW-Q30A YYS7
+        - added support for SONY DVD RW DW-Q31A LYS7
+       
+
+1.0.8.17 18 Jul 2006
+        - added support for Pioneer (Buffalo) DVR-111D 8.25, DVR-111L 8.26
+          Thanks to PumaUK for the tests.          
+        - changed riplock patch for LG GSA-H10 firmwares to add support for
+          R/RW/RDL media. This patch skips the whole speed reduction part, 
+          hopefully without side effects. Riplock removal was tested on JJ11
+          firmware for DVD-ROM SL/DL,+-R/+-RW/+DL media.
+          Thanks to aqs2k and PumaUK for the tests.          
+
+
+1.0.8.16 06 Jul 2006
+        - added riplock patch for LG GSA-H10 firmwares.
+          This patch was tested on JJ11 and JL11 firmwares and should also
+          work on H10A and H10L firmwares.
+          Thanks to aqs2k, C0deKing and PumaUK for the tests.          
+          
+        - added missing -R9 MID display for HL-DT-STDVDRRW GSA-H20L 1.01.
+          Thanks to Darth Boy for the hint.
+
+
+1.0.8.15 29 Jun 2006
+        - added support for BENQ DVD DD DW1640 BSRB
+        - verified support for BENQ DVD DC DW1670 1.02
+        - added support for DVD+-RW ND-3650A 1.04/K103
+        - fixed some inconsistancies between web page, change log and about box
+        - verified support for LG GSA-H10L LL11
+
+
+1.0.8.14 26 Jun 2006
+        - added read speed patch for LG 4163/4167
+            DVD+R/-R        6.8x start/16.2x end/12.2 average
+            DVD+RW-RW/+R9   5.2x start/12x end/9.5 average
+            DVDROM-DL       5.2x start/12x end/9.5 average
+          Thanks to PumaUK for the tests.
+        - added riplock patch for LG 4163/4167
+          Thanks to TDB for the initial LG 4167 riplock patch.
+        - added support for HL-DT-STDVDRRW GSA-H20L 1.01
+          The LG 4164/66/H20L support currently suffers from firmware
+          restrictions and needs further tweaking:
+            4x +R and all -R media is locked on their write speed
+        - added support for PIONEER DVR-111D 1.23, DVR-111 1.23
+        - added support for NEC DVD+-RW ND-4650A 1.02
+        - added support for NEC DVD+-RW ND-3570A 1.11
+        
+
+1.0.8.13 30 May 2006
+        - added support for BENQ DVD DD DW1640 BSQB
+        - added support for PIONEER DVR-110D 1.41, DVR-110 1.41
+        - added DVD-RAM write speed display for Pioneer firmwares
+        - added support for TSSTcorpCD/DVDW SH-S182D SB00
+        - added support for TSSTcorpCD/DVDW SN-S082D SH01, SS01 slimline drive
+          Some 2x -RW MIDs are reported with wrong write speeds
+        - verified support for Liteon SHM-165H6S HS0D, SHW-160H6S CS07, 
+          SHM-160P6S PS0A
+
+
+1.0.8.12 24 May 2006
+        - added support for TDB Pioneer DVR-111D/L 8.19 flasher
+
+
+1.0.8.11 23 May 2006
+        - added support for Pioneer (Buffalo) DVR-111D 8.19, DVR-111L 8.19
+          Thanks to beach-hobo for the tests.          
+        - added support for PHILIPS DVDR1640P P3.7
+        - added support for PHILIPS PBDV1640P B3.7
+        - added crossflash option for Benq DW60 firmwares, supporting
+          crossflash from Benq DW60 OEM (ATAPI   DVD DC 8X16X8X) and  
+          Plextor PX-750 firmware to Benq DQ60 retail firmwares
+          Thanks to DMagic1, KTL  and yanxi for the tests.
+
+
+1.0.8.10 19 May 2006
+        - fixed bug that disabled the write speed checkboxes for most 
+          firmwares. Bug was introduced with V 1.0.8.9.
+          Thanks to Supi for reporting the problem.
+
+
+1.0.8.9  18 May 2006
+        Additional support for Benq Panax chipset drives:
+          - added support for BENQ DVD DC DW1670
+          - added support for SONY DVD RW DRU-820A 1.0b (Benq DW1670 clone)
+          - added support for ATAPI DVD DC 16X8X5 (Benq DW1670 OEM)
+          - added crossflash option for DW1670 firmwares
+          - added support for BENQ DVD DC DQ60 (TEAC 516E clone)
+          - added support for PLEXTOR DVDR PX-750A (TEAC 516E clone)
+          - added disabling of write speeds, which enables 12x PCAV
+            write strategies when disabling 16x write
+          - added display of 12x write speed if 16x is available for
+            easier 12 write speed support after disabling 16x
+          Thanks to DMagic1, ghetocowboy, yanxi and zevia for the tests.
+        - added support for NEC NEC DVD_RW ND-3500AG2.1B firmwares,
+          offering lossless swapping for +R/-R/+R9 media
+          Thanks to pinto2 for the tests.
+        - fixed crash occuring when loading some NEC 1300 firmwares               
+
+
+1.0.8.8  04 May 2006
+        - added support for BENQ DVD DD DW1640 BSPB
+        - added support for BENQ DVD DD DW1650 BCHC
+        - added support for BENQ DVD LS DW1655 BCHB
+          Thanks to zevia for testing the 1650/1655 firmwares.
+          For technical reasons (running out of free space in the firmware)
+          display and swapping of DVD-R9 and 2.4x DVD+R9 is currently not
+          available for 1655 BCHB.
+        - enabled read speed patch for unknown benq 1650/1655 firmwares
+        - fixed bug preventing -R overspeeds on LG H10 firmwares
+          Thanks to galadhon for reporting the problem.
+          
+
+1.0.8.7  17 Apr 2006
+        - added support for PIONEER DVD-RW DVR-111(D) 1.19 
+        - added support for Liteon SlimtypeDVDRW SLW-831S
+        - added support for Liteon SlimtypeDVDRW SLW-833S
+        - verified support for HL-DT-STDVDRRW GWA-4164B 1.05
+        
+
+1.0.8.6  11 Apr 2006
+        - fixed bug disabling -R lossless strategy swapping for pioneer firmwares
+
+
+1.0.8.5  10 Apr 2006
+        - added support for PIONEER DVD-RW DVR-111(D) 1.06, 
+          supporting original firmware and TDB flasher/firmware package
+          Thanks to beach-hobo for the tests.          
+        - added +RW 3.3x speed display for pioneer firmwares
+        - added DVD-RAM media code display for pioneer firmwares,
+          no speed display yet
+          
+        - added support for BENQ DVD DD DW1650 BCFC
+        - added support for BENQ DVD LS DW1655 BCGB
+          Thanks to alan1476 for testing both firmwares.
+          
+        - fixed +RW table scanner problem with NEC ND-6750A, ND-7550A, ND-7551A
+        - fixed 8x +RW speed display problem for Samsung SH-W162 firmwares
+        - added support for HP DVD Writer 740e
+        - verified support for Liteon SHM-165H6S HS07, SHW-160H6S CS06, 
+          SHM-160P6S PS09, SHW-16H5S LS0W, SHW-1635S YS0X
+        
+        
+1.0.8.4  12 Mar 2006
+        First Toshiba drive family support
+        - added support for TSSTcorpCD/DVDW TS-H552A / TOSHIBA CD/DVDW SD-R5372
+          Thanks to Hijacker and Toshibaer for the support.
+        
+        - added support for HL-DT-STDVDRRW GWA-4166B 1I24 05/09/21
+        - added support for LG GSA-H10A JL02,JL03
+          Thanks to yangxi for the tests.        
+        - added support for LG GSA-H10N JJ11
+        - verified support for LG 4167 DJ12,DJ13,DL13
+
+        - added support for NEC DVD_RW ND-3550A (done already in 1.0.7.7)
+        - added support for NEC DVD_RW ND-7550A 1.01
+          Thanks to tiberia for the tests.
+        The following NEC firmwares are not tested on drives yet:
+          - added support for NEC DVD_RW ND-3551A 2.01
+          - added support for NEC DVD_RW ND-6750A 2.01
+          - added support for NEC DVD_RW ND-4570A 1.02
+          - added support for NEC DVD_RW ND-4571A 1-01
+          - added support for NEC DVD_RW ND-7551A 1-02
+
+        - added support for DVR-110D 8.39, DVR-110 8.39
+          Thanks to PumaUK for the tests.
+        - added read only support for ASUS DRW-1608P2S firmwares
+
+        - added support for PHILIPS DVDR1648P1 P2.3
+        - added read only support for SONY DVD RW DRU-820A 1.0b
+
+        - added support for LITE-ON DVDRW SHM-165P6S MS0M
+          Some MIDs in the +R table had the first character tagged, which
+          confused the table scaner.
+        - added support for SONY DVD RW DW-Q30A YYS5, YYS6
+        
+        - added support for BTC 1016IM A091, +RW speeds needed to be fixed
+
+
+1.0.8.3  27 Jan 2006
+        - added support for PIONEER DVR-110D 1.39, DVR-110 1.39
+          The +R9 speeds of the 110d 1.39 firmware are not displayed correctly
+
+
+1.0.8.2  27 Jan 2006
+        - fixed bug disabling Benq 1640 read speed patch introduced with 1.0.8.1
+          Thanks to DimeDeviL for reporting the problem.
+        - relaxed Benq .cvt file size check to support the larger 1655 .cvt files.
+          Thanks to beach-hobo for reporting the problem.
+        - added support for SONY DVD RW DRU-720A JY07/JY08
+        - verified support for LITE-ON DVDRW SHW-1635S YS0W
+        - added read only support for TSSTcorpCD/DVDW SH-W162D TS00, 
+          SH-W162L TS00/01, SH-W163A TS00
+        
+
+1.0.8.1  22 Jan 2006
+        - added first support for BENQ DVD DD DW1650 BCDC
+        - added first support for BENQ DVD LS DW1655 BCDB
+        Thanks to alan1476 and zebadee for the alpha tests, also to 
+        DVD_PREDATOR and jkami for the additional tests.
+        MKM 001 media is reported to support 8x write speed, which does
+        not match reality. Please report other media table inaccuracies.
+        
+        - enabled riplock patch for Pioneer 110 firmwares 
+        - verified support for HL-DT-STDVDRRW GSA-4166B 1.00
+        
+        
+1.0.8.0  15 Jan 2006
+        This release adds first support for Panasonic MN103 chipset drives.
+        - added support for HL-DT-STDVDRRW GWA-4164B 1.I0
+        - added support for HL-DT-STDVDRRW GSA-4166B 1.01
+          Thanks to ItalianJob for the alpha tests.
+          The LG 4164/66 support currently suffers from firmware 
+          restrictions and needs further tweaking:
+            4x +R and all -R media is locked on their write speed            
+
+        - added support for TEAC DV-W516E 1.0F
+          Thanks to yangxi for the alpha tests and testing the drives
+          safe mode :)
+          Strategy swapping for -R/+R media is lossless, so the target
+          strategy can still be used. 
+          Overspeeding of 4x media seems to work.
+
+        - added read only support for BENQ DVD DC DQ60 
+          (TEAC DV-W516E) clone         
+
+        - added support for +R9 8x table in Benq 1640 firmwares
+        - added support for -RW 6x table in Benq 1640 firmwares
+          and fixed -RW speed display
+          
+        - added support for LITE-ON DVDRW SHW-160H6S CS05
+        - added support for LITE-ON DVDRW SHM-165H6S HS06
+        - verified support for LITE-ON DVDRW SHW-160P6S PS08
+        - verified support for LITE-ON DVDRW SHM-165P6S MS0F
+        - verified support for LITE-ON DVDRW SHW-1635S YS0V
+
+        - added support for Samsung TS-H552B TS10
+        - added read only support for Samsung TS-H552D CM2
+
+        - speeds for probably disabled strategies for Pioneer 110 
+          are not displayed anymore, which changes on 110 1.37:
+              MKM_____ 003    8x,6x,4x,2.4x  -> 2.4x
+              CMC MAG_ M01    12x,8x,6x,4x   -> 8x,6x,4x
+              RITEK___ R04    12x,8x,6x,4x   -> 4x
+
+
+1.0.7.8  23 Dec 2005
+        - added support for BENQ DVD DD DW1640 BSOB      
+        - added support for BENQ DVD DD EW164B BEHB
+        - added support for PHILIPS SPD3000CC Y5S7 (LiteOn 1635 clone)       
+
+
+1.0.7.7  11 Dec 2005
+        - added support for BENQ DW1640 BSNB
+        - added support for BENQ DVD DD EW164B BEGB
+        - added support for PIONEER DVR-109 8.58, DVR-110D 8.37, DVR-110 8.37
+        - added support for Samsung TS-H552U US07
+
+
+1.0.7.6  26 Nov 2005
+        Pioneer changes:
+          - added support for PIONEER DVD-RW DVR-110 1.37, DVR-110D 1.37,
+            thanks to PumaUK for the tests.
+          - fixed bug displaying wrong speed values for -R MIDs without strategy
+          - speeds for disabled strategies are not displayed anymore,
+            which changes on 110 1.22:
+              CMC MAG_ E01    12x,8x,6x,4x   -> 6x,4x
+              DAXON___ AZ2    8x,6x,4x       -> 6x,4x
+              INFOME__ R20    8x,6x,4x       -> 6x,4x
+              MBI 03RG30      8x,6x          -> (nothing)
+              PVC001001       2x             -> (nothing)
+              PVCR001002      4x,1x          -> 4x
+              TTG01           8x,6x,4x,2x,1x -> 4x,2x,1x
+            and on 109 1.58:
+              MAXELL__ 002    12x,8x,6x,4x -> 8x,6x,4x
+              RICOHJPN R02    12x,8x,6x,4x -> 8x,6x,4x
+              RITEK___ R03    12x,8x,6x,4x -> 8x,6x,4x
+              SONY____ D11    12x,8x,6x,4x -> 8x,6x,4x
+              SONY08D1        12x,8x,6x,4x -> 8x,6x,4x
+        - added support for LITE-ON DVDRW SHM-165P6S MS0A
+        - added support for LITE-ON DVDRW SHW-160P6S PS04
+        - added support for LITE-ON DVDRW SHW-16H5S LS0R 
+          default support had a problem with the speed display of a +R table
+        - added support for LITE-ON DVDRW SHW-1635S YS0R
+          default support had a problem with the speed display of a +R table
+        - verified support for Samsung TS-H552C (SH-W162C) TS08-10
+        - disabled increasing of write speed by selecting an additional speed
+          checkbox. This did only work with some older Liteon drives anyway.
+
+
+1.0.7.5  10 Nov 2005
+        - added support for PIONEER DVD-RW  DVR-110 1.22
+          Special thanks to a currently unnamed supporter for the DVR-A10XL firmware
+          link and once again to PumaUK for the alpha tests.
+
+
+1.0.7.4  07 Nov 2005
+        - added support for TDB's LG windows flasher to support more LG 4080 firmwares
+        - improved LG4080 table scanner to work better with some OEM firmwares
+        - added support for additional DVDRAM table in Liggy&Dee NEC 4550 1x1 firmware
+
+
+1.0.7.3  05 Nov 2005
+        - added riplock patch for Pioneer 109 firmwares, read speed is 
+          DVD-SL 16x, DVD-DL 12x on CSS protected DVDs instead of 5x.
+          This patch is based on the Pioneer 108 riplock patch by >NIL:.
+          Thanks to DVD_PREDATOR for the tests.
+        - added support for PIONEER DVD-RW  DVR-109 8.57, and this time
+          it is really there :)
+        - verified support for LITE-ON DVDRW SHW-1635S YS0N
+
+
+1.0.7.2  03 Nov 2005
+        - added lossless -R strategy swapping for Pioneer 109/110 firmwares
+          Thanks to PumaUK for the tests.
+        - added support for PIONEER DVD-RW  DVR-109 8.57
+          Thanks to DVD_PREDATOR for the tests.
+        - fixed problem with MCC 004 MID in PIONEER firmwares. This MID is
+          referenced twice, by a 16x and 12 strategy. The second one, 12x
+          strategy was used when swapping to MCC 004. It is ignored now.
+          Thanks to richman for reporting this problem.
+        - added support for BENQ DW1640 BSMB
+        - added support for LITE-ON DVDRW SHW-16H5S LS0N
+        - verified support for LITE-ON 1673S JS0B
+        - verified support for SONY DVD RW DRU-710A BYX5
+
+1.0.7.1  24 Oct 2005
+        - enabled the PIONEER DVD-RW  DVR-109 1.58 support
+          Thanks to Wesociety for making the alpha tests.
+        
+
+1.0.7.0  23 Oct 2005
+        - added support for Pioneer 109/110 family drives
+          Special thanks to >NIL: and TDB, also to the brave alpha testers
+          PumaUK, agent009 for testing the patches.
+          
+          Current version supports:
+            PIONEER DVD-RW  DVR-110D1.22
+            PIONEER DVD-RW  DVR-110D8.22
+          other 109/110 firmwares are supported read only until tester
+          have checked them.
+          +R, +R9 and -R9 strategy swapping is lossless, so the source
+          media code is still available after swapping.
+          -R, -RW and +RW strategy swapping renames the source media code,
+          so it is not available anymore.
+          4x -R media seems to be locked at that speed.
+
+        - added support for NEC DVD_RW ND-4551A
+        - added support for PHILIPS DVDR1628P1 Q2.2
+        - verified support for LG 4167 DL12
+        - verified support for LITE-ON 1693S KS0B
+        - verified support for C0deKing's 1693S KC1B quality patched firmware
+
+
+1.0.6.7  06 Oct 2005
+        - added support for NEC DVD_RW ND-4550A
+          Special thanks to Liggy for providing the needed information.
+        - added read only DVD-RAM support for NEC 4550        
+        - added support for LITE-ON DVDRW SHW-1635S YS0G
+        - added support for Cyberhome DX162D-A 170F
+        - fixed drive detection problem with some LG 408x firmwares
+        - added downspeeding of overspeeded media for LG firmwares, 
+          e.g. MCC 003@a real 8x strategy
+        - verified support for LITE-ON DVDRW SOHW-832S VS0J
+        - major code cleanup in drive type detection and parameter setup
+
+
+1.0.6.6  22 Sep 2005
+        - fixed bug for NEC 2510 firmwares preventing complete -R table display
+          Thanks to easy-going-man for reporting this bug.
+
+
+1.0.6.5  18 Sep 2005
+        - added support for LG GSA-4165 DL04, GSA-4167 DJ11,DL11
+        - added support for NEC DVD+-RW ND-6500A
+        - added support for NEC DVD+-RW ND-2510A
+        - added support for NEC DVD_RW ND-2510A 
+          currently no speed display for firmwares before 2.F9
+        - added support for NEC DVD_RW ND-1300A
+          currently no speed display
+        - added video dvd riplock patch for NEC firmwares
+        - fixed speed display for LITE-ON DVDRW SHW-1635S YS0B
+        - verified support for SONY DVD RW DRU-800A KY05
+        - added support for HP 400c KH27 (Benq DW800 clone)
+
+
+1.0.6.4  13 Sep 2005
+        - added support for BENQ DVD DD EW164B BEFB
+          This firmware is for external Benq 1640 drives, supports UDMA4.
+        - added support for PHILIPS DVDR1648P1 P2.2
+        - added support for LITE-ON DVDRW SHW-1635S YS0B
+        - verified support for LITE-ON DVDRW SOHW-812S US0S
+
+
+1.0.6.3  07 Sep 2005
+        - fixed bug with renaming -R MIDs introduced in 1.0.5.7 
+          This bug also caused problems with renaming +R media of NEC 3500 firmwares.
+          Thanks to DMagic1 for reporting the problem.
+
+
+1.0.6.2  02 Sep 2005
+        - added support for BENQ DW1620 B7W9
+        
+
+1.0.6.1  31 Aug 2005
+        - added support for BENQ DW1625 BBIA
+        
+
+1.0.6.0  31 Aug 2005
+        Forgot to set the last release to this release number :)
+        - added support for BENQ DW1640 BSLB
+        - added support for PHILIPS PBDV1640P B3.6
+        - verified support for PHILIPS DVDR885P P2.0
+
+
+1.0.5.9  25 Aug 2005
+        Thanks to Crisao23, ise, lui_gough, PumaUK for testing the LG patches
+        - added LG GSA-4020/4040 support
+        - added LG GSA-4081/4082 support
+          overspeeding of 4x media does not work
+          currently missing 8x and 16x media can be used at 8x
+        - added LG GSA-4120 support 
+          overspeeding of 8x media to 12x is not implemented yet
+        - added LG GSA-4160 support
+          overspeeding of 4x -R media does not work
+          supports overspeeding of 4x/8x +R media to 12x and 16x
+          all +R MIDs already supporting 12x can be swapped to 16x
+          four additional +R MIDs can be swapped to 12x/16x
+        - changed GSA-4163 support
+          overspeeding of 4x -R media does not work
+          supports overspeeding of 4x/8x +R media to 12x and 16x           
+          supports overspeeding of 8x -R media to 16x           
+          all +R MIDs already supporting 12x can be used @16x
+          six additional +R MIDs can be swapped to 12x/16x
+          six additional -R MIDs can be swapped to 16x        
+          
+        - added support for LITE-ON DVDRW SOHW-1653S CSTR
+        - added support for NU-Tech DVDR/RW DDW-164
+
+
+1.0.5.8  17 Aug 2005
+        - fixed problem with loading already patched Benq 1640 BS0K firmware
+
+
+1.0.5.7  15 Aug 2005
+        - fixed display of MID names containing binary $00
+        - added support for BENQ DW1640 BSKB
+        - enabled read speed patch for Benq 1640 for +R9 media
+        - added support for PHILIPS DVDR1648P1 P1.2 (Benq 1640 clone)
+        - added support for PHILIPS 16LS P1.9
+        - added support for BENQ DVD DD EW162I 47P9
+        - added support for Cyberhome DX162D-A 150F
+        - added support for SONY DVD RW DRU-800A KY04
+        - verified support for LITE-ON 1673S JS0C/1693S KS0A
+        - verified support for Samsung TS-H552C (SH-W162C) TS03-07
+
+
+1.0.5.6  23 Jul 2005
+        - added NEC ND-3500 support
+        - removed display of MID 000000000000 (Nec firmwares)
+        - added support for BENQ DW1640 BSJB
+        - added support for HP640v JOU4 (external LS drive)
+        - added support for PHILIPS DVDR1640P P3.6
+        - added support for BTC 1016IM A188
+        - added support for SONY DVD RW DW-Q58A slimline drive (-R9 missing)
+        - removed some garbage displayed in the LG 4163 A105 MID list
+        - removed speed id field from GUI
+
+
+1.0.5.5  06 Jul 2005
+        - added support for BENQ DW1640 BSIB
+        - changed/fixed BENQ DW1640 +RW speed display, found 2.4x +RW MIDs
+        - verified support for SONY DW-D56A PFS3, LITE-ON 1673S JS0B/1693S KS09
+        
+
+1.0.5.4  30 Jun 2005
+        - fixed bug introduced in 1.0.5.3 breaking LG 4163 support
+        
+
+1.0.5.3  26 Jun 2005
+        - Benq DW1640: 
+          - added lossless strategy swapping for +R, -R
+          - added missing speed displays
+          - selected different table for -R media. The firmware has three(!) of them,
+            having different content. Looks like I took the right one now.
+          - removed 4x -R write lock, so you can overspeed your TYG01
+        - added NEC ND-6650A support
+        - removed 2x and 6x speed display if maxspeed >= 8x for LG41xx firmwares
+        - fixed problem with firmware revision display for HP640c JS04
+
+
+1.0.5.2  18 Jun 2005
+        - added read speed patch for Benq 1640, 15.5x on DVD-DL disks :)
+        - added support for BENQ DW1625 BBHA
+        - added support HP 640c FS04 aka JS04. Looks like MCSE displays an internal
+          firmware name :)
+        - added read only support for Samsung TS-H552C (SH-W162C) TS02/CI00/CI01
+
+
+1.0.5.1  12 Jun 2005
+        - added support for PHILIPS DVDR1640P B3.5
+        - added read only support for Samsung TS-H552C (SH-W162C) TS00/01
+          The firmware might be checksum protected, this has to be tested.
+          Volunteers are welcome.
+        - fixed bug in renaming +R9 MIDs
+        - added renaming for -R9 MIDs
+        NEC related changes:
+          - improved handling of +R9 table in Liggy/Dee patched firmwares
+          - improved speed table detection
+          - enabled lossless strategy swapping for RW and DL media
+        
+        
+1.0.5.0  09 Jun 2005
+        - added first support for NEC ND-3520A and ND-3540A
+          including lossless strategy swapping
+          Special thanks to Quikee and Liggy for supplying NEC specific infos
+          and to PDU and Scorpiosoft for the alpha tests.
+          Support for NEC ND-3530A and ND-6650A is ready and waiting for alpha testers.
+        - added support for PHILIPS DVDR1640P P3.5
+
+
+1.0.4.17 31 May 2005
+        - added support for PHILIPS 16LS P1.8
+        - added support for Samsung TS-H552U CH04
+        - verified support for Liteon 1653 CS0P 
+        - verified support for Liteon LVW-5005 drives DDW-451S G2BD, DDW-813S B208          
+        - verified support for BTC 1016 A086        
+
+
+1.0.4.16 20 May 2005
+        - fixed bug introduced with 1.0.4.15 in auto renaming for strategy swapping
+          of -R media. This bug occurred with Liteon/BTC/Samsung firmwares.          
+
+
+1.0.4.15 17 May 2005
+        - sorting uses media speed as sort criteria now
+        - added Omnipatcher compatible media code list output in the file menu
+        - added support for BENQ DW1640 BSHB
+        - added support for PHILIPS PBDV1640P B3.4
+        - added support for PHILIPS DVDR1640P T3.4 (T like Test, NVidia fix)
+
+
+1.0.4.14 12 May 2005
+        - added support for BENQ DW1625 BBGA
+
+
+1.0.4.13 09 May 2005
+        - removed firmware write lock for 4x DVD-R media on several newer Benq firmwares:
+          1610 B8V9, 1620 B7U9/V9, 1625 BBEA/FA
+        - added experimental support for BENQ DW1640 BSGB having some restrictions
+          - no +RW/-R speed display
+          - no lossless strategy swapping yet, so changing a write strategy removes
+            the target strategy          
+
+
+1.0.4.12 05 May 2005
+        - added support for Samsung TS-H552B TS10
+        - added support for SONY DRU-710A BYX4
+        
+
+1.0.4.11 05 May 2005
+        - added support for BENQ DW1625 BBFA
+        - added support for PHILIPS 16LS P1.7
+
+
+1.0.4.10 01 May 2005
+        - added support for SONY DVD RW DRU-800A KY01
+
+
+1.0.4.9 26 Apr 2005
+        - added support for Liteon 1673 JS07
+        - added support for Liteon 1693 KS04
+        - fixed speed display bug for some 16x -R media on Liteon 1673 firmwares
+
+
+1.0.4.8 23 Apr 2005
+        - changed table display so that changed MIDs get the focus after table reload
+        - changed dual layer media naming from +RDL to +R9
+        - added support for BENQ DVD DD DW1610 B8V9
+        - added support for BENQ DVD DD DW1620 G7V9
+        - added support for PHILIPS 16LS P1.6
+        - added support for Samsung TS-H552B TS09, TS-H552U US06 firmwares
+        - some 6x -RW MIDs were missing in Samsung MID listing before
+        - verified support for SONY DVD RW DRU-720A JY02/03
+        - added support for BTC 1016 A082
+        - some +R MIDs were missing in BTC 1016 A07 MID listing before 
+        - verified support for BTC 1004 0251, BTC 1008 0060, BTC 1108 B430          
+
+
+1.0.4.7 16 Apr 2005
+        - added support for BENQ    DVD DD DW1620   B7V9
+        - verified support for Liteon 1653 CS0M
+
+        
+1.0.4.6 10 Apr 2005
+        - auto rename was missing in the release version
+
+        
+1.0.4.5 10 Apr 2005
+        - added support for LG 4163 A104, thanks to TDB, Dee-27 and delta123
+        - added support for Cyberhome DX162D-A 140F, thanks to TDB and ccbadd
+          changing the write strategy does not seam to work for some +R media
+          speed reducing is not implemented yet
+        - added support for 1625 family: BENQ DW1625 BBEA, HP 640c ES04, PHILIPS 16LS P1.5
+          including lossless strategy swapping and read speed patch
+        - added support for Liteon 852 PSX3
+        - read speed patch for 822 B3LC is now also in the released version
+        - added auto rename feature used when no lossless strategy swapping is supported
+          and list entries are double clicked
+
+
+1.0.4.4 25 Mar 2005
+        - added support for Liteon 1653 CS0K
+
+
+1.0.4.3 24 Mar 2005
+        - added read speed patch for 822 B3LC, thanks to johnacash for testing
+        - added support for Benq 1610 B8M9 firmware, thanks to kylewong for testing
+        - changed read speed patch implementation. A read speed patch applied with
+          an older MCSE version can not be reset with this or higher versions.
+        - removed read speed patch for DVD+R9 media
+        - verified support for Samsung TS-H552B TS08, TS-H552U US05 firmwares
+
+
+1.0.4.2 19 Mar 2005
+        - enabled full support for Benq DW 1610 B8T9 
+          including lossless strategy swapping and 16x read speed patch
+          special thanks to boobytrap for the alpha tests
+        - added support for PHILIPS PBDV1640P B3.2
+        - added support for BTC 1016 A07R
+        - added support for Samsung TS-H552B TS07, TS-H552U US04 firmwares
+        - verified support for Liteon 1673 JS05
+        - locked non available speed change checkboxes for Benq firmwares
+
+
+1.0.4.1 13 Mar 2005
+        - added Benq 1620 type drives 16x DVD read speed support for -R/-RW
+
+
+1.0.4.0 13 Mar 2005
+        - allowing 16x DVD read speed on Benq 1620 type drives
+        - added support for C0deKing's LITE-ON DVDRW SOHW-1633SBYX3
+        - fixed speed display update bug occuring when changing the write speed
+        
+
+1.0.3.11 11 Mar 2005
+        - added support for SONY DVD RW DRU-710A BYX3
+        - added support for HP 630c AH26/CH16
+        
+
+1.0.3.10 27 Feb 2005
+        - added Load/Save/Export Media Code buttons to main dialog, some minor gui changes
+        - added supported drive list to about box
+        - added usage for command line options
+        - enabled Benq 822 B3LC/PHILIPS DVDR885P P1.9 support with lossless strategy swapping
+        - added support for LITE-ON DVDRW SOHW-1653S CS0G
+
+
+1.0.3.9 23 Feb 2005
+        - added support for LITE-ON DVDRW SOHW-1653S CSTJ
+        - added support for BENQ    DVD DD DW1620   B7U9
+
+
+1.0.3.8 20 Feb 2005
+        - added support for Benq bulk firmwares ATAPI DVD DD 2X16X4X16 G7P9,G7T9
+        - fixed bug with BTC .hex files
+        - added 2x write speed display for benq drives -R media supporting 8x writing
+
+        
+1.0.3.7 19 Feb 2005
+        - added direct .exe file patching for the supported Benq/Philips 1620 firmwares,
+          .cvt files are still supported
+        - cvt header with bad length info are accepted now
+        - fixed crash when changing speed settings before selecting a media code,
+          thanks Pac         
+
+
+1.0.3.6 14 Feb 2005
+        - added support for BENQ    DVD DD EW162I   47L9
+        - added support for BENQ    DVD DD DW1620   B7P9
+        - added support for PHILIPS DVDR1640P       P3.2
+        - added support for PHILIPS DVDR1640P       P3.4
+        - added support for SONY DVD RW DRU-720A JY01
+
+
+1.0.3.5 08 Feb 2005
+        - added support for ARTEC VOM-12E48X 100A/100D
+          this feature is untested on real drives
+
+
+1.0.3.4 07 Feb 2005
+        - added my first lossless strategy swapping for BENQ 1620 B7T9 by double 
+          clicking media code list entry. The original media code is still active.
+        - added support for Liteon 401 ES0E/ES0G
+        - added support for Liteon 421 L3S1 to close this last white spot :)
+        - added support for BTC 1016 A07M
+        - added warning window when saving firmware
+
+
+1.0.3.3 05 Feb 2005, maintenance release
+        - added overwrite protection when saving files
+        - added support for Liteon 1673 JS02
+        Several Samsung TS-H552 fixes
+        -   added US03
+        -   fixed -R table structure bug introduced in 1.0.3.2
+        -   fixed -R speed id, was wrong for all firmwares before
+        -   fixed +R speed id problems occuring in TS06 and US01
+     
+
+1.0.3.2 30 Jan 2005
+        BENQ 1620 read/write support, currently limited to B7T9
+        - added BENQ 1620 +DL speed, +RW speed+revision reading
+        - added BENQ write speed reduction for -R/+R to disable 16/12/8x writing
+        - added BENQ file pack+checksum support
+        - added BENQ patch friendly +R table generation for B7T9
+        special thanks to TDB and the beta testers of prepatched firmwares
+
+
+1.0.3.1 19 Jan 2005
+        - added basic read only Cyberhome DX162D support, no speed guessing yet
+
+
+1.0.3.0 07 Jan 2005
+        - added basic read only BENQ support
+
+
+1.0.2.3 14 Dec 2004
+        - added command line options
+            -i=<InputFile>
+            -e=<ExportedMediaTable>
+        - added basic BENQ 1620 support 
+
+
+1.0.2.2 06 Dec 2004
+        - fixed handling of 16x burn speed checkbox for 7-bit and 9-bit encodings
+        - fixed bug that lost speed changes done before adding new media codes        
+
+
+1.0.2.1 04 Dec 2004
+        - added support for SONY DVD RW DRU-710A BYX2
+        - added firmware date/revision output for Samsung TS-H552 firmwares
+        - added support for Samsung TS-H552U drive, US01 
+        - verified support support for Samsung TS-H552B drive, TS05
+
+
+1.0.2.0 21 Nov 2004
+        - fixed non standard slimline drive (852/D56/R56) speed id interpretation
+          and speed checkboxes handling, thanks barcoder for making the tests
+        - fixed handling of 16x burn speed checkbox, thanks code65536
+        - improved table scan to find some missing +R media codes in BS0K
+        - added firmware name detection for Gigabyte OEM drives
+        - added reading of single/multi part intel hex formate firmware files for BTC firmwares
+        - added support for BTC 1016IM drive, -RW speeds might be wrong for A07F firmware
+        - added support for Samsung TS-H552B drive, TS02, TS04 firmwares
+
+
+1.0.1.0 14 Nov 2004
+        - added support for BTC 1004/1008/1108 drives
+        - added +R table scan support for empty manufacture names
+
+
+1.0.0.4 14 Nov 2004
+        - fixed name setting bug
+        - added replace support for empty entries, but table scan does not support
+          empty manufacture names, this collides with the table search.
+
+
+1.0.0.3 13 Nov 2004
+        - media codes can be edited directly now without importing the hex input
+        - both DL table entries are changed now
+
+
+1.0.0.2 13 Nov 2004
+        - window resizing problem fixed, thanks C0deKing
+        - media code block hexdump format is taken from the code to be replaced now,
+          because DVD Identifier seams to use different header outputs in different versions :(.
+
+
+1.0.0.1 11 Nov 2004
+        - changed method to detect media code block hexdump format, thanks pinto2
+
+
+1.0.0.0 11 Nov 2004
+        - initial release
+

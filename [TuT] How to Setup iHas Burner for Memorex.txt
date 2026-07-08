@@ -1,0 +1,201 @@
+[B]This is how I got [I][U]MY[/U][/I] solution to these problems when using Memorex DvD+R DL's:
+[/B][LIST][SIZE=1][B]In ImgBurn it stops burning at 50%
+[*]In ImgBurn it stops verifying at 50%
+[*]Backups show "Disc Unrecognizable" in Xbox 360
+[*]Backups get weird "Eye" look on the CD // Possible faulty Disk[/B][/SIZE]
+[/LIST]
+
+Personally I use a iHas-525b and a iHas-424b to burn backups. 
+[B][I]I do NOTT use Verbatims and THIS IS THE REASON WHY THIS WOULD USUALLY HAPPEN[/I][/B] so the first thing you have to do when you get your iHas burner is flashing the right firmware on it that allows it to burn at 2.4x Speed for your CD (in my case Memorex)
+Even if you CHOOSE 2.4x Speed in ImgBurn it will automatically default the speed to what ImgBurn prefers for the CD, usually 4x or 8x+. With this comes the chance of burning through CD's.
+
+[B][SIZE=1]Why not use Verbatims noob?[/SIZE][/B]
+Simple, 
+[SIZE=4][COLOR="#FF0000"][B]50 Verbatims DvD +R DL on Ebay = $48[/B][/COLOR]
+[B][COLOR="#008000"]50 Memorex DvD +R DL on Ebay = $30[/COLOR][/B][/SIZE]
+Not to mention that this simple fix has worked for me, my little brother; and 2 other friends of mine (local friends) and none of us have gone through a single bad burn sense doing this.
+[I][COLOR="#FF0000"][SIZE=1][B]Always clear your OPC History THIS IS SUPER IMPORTANT![/B][/SIZE][/COLOR][/I]
+
+[B][SIZE=1]Why 2.4x and not faster?
+[/SIZE][/B]I've personally tried other speeds and it "worked" but not 100% of the time or even close. Writing at this slower speed is much safer and though it takes longer its worth it because your not going to be burning through CD's for no reason. Also at 2.4x and with following a simple task, I've not gone through one bad CD sense I applied this simple method.
+
+[list][B][COLOR="#FF0000"]Quick tip; always run your Backups through ABGX360 Two(2) Times![/COLOR][/B][/list]
+
+[B]What your going to need:[/B]
+[SIZE=1][B][list]ImgBurn
+[*]Latest Firmware for your iHas Burner
+[*]DvD Identifier
+[*]Media Code Speed Edit
+[*]EEPROM_Utility
+[*]Flash-Utility[/list][/B][/SIZE]
+Get ImgBurn yourself, rest are in this download  [url=http://www.mediafire.com/?7gy82coqi1fv625]How to FIX Errors from Burning or Verifying when using Memorex.rar[/url]
+
+[HR][/HR]
+[CENTER][B][COLOR="#FF0000"]::::: DISCLAIMER :::::[/COLOR][/B]
+[COLOR="#FF0000"]Im not held responsible if YOU mess ANYTHING UP!
+In any way shape or form because this is a simple method.
+This method has worked for me and numerous others and as long as you follow this step by step you should be fine.
+Do this on your own risk![/COLOR]
+[/CENTER][HR][/HR]
+
+
+
+
+[HR][/HR]
+[B][I][SIZE=5]Creating your own Modified iHas Firmware[/SIZE][/I][/B]
+[HR][/HR]
+
+[B][I]Lets begin...[/I][/B]Now that you have everything downloaded.
+
+Open Up [B][I][U]Media Code Speed Edit[/U][/I][/B]
+Where it says "[I]Firmware Rev.[/I]" click "[I]Load[/I]" and load the firmware that matches your model iHas burner ([I]In my case iHAS-424B-GL1A-[/I])[B][I][SIZE=1]
+THIS IS GOING TO BE THE MODDED FIRMWARE YOU FLASH TO YOUR DRIVE[/SIZE][/I][/B]
+
+Now, Open Up [B][I][U]DvD Identifier[/U][/I][/B]
+Select your iHas Burner (at the top) and now place the Memorex DvD that you want to use in your iHas burner
+Now simply click "[I]Identify[/I]"
+You get a dialog of the information of the CD. 
+
+[B]All we need to remember is:[/B]
+[B][SIZE=1][list] Manufacturer ID :
+[*] Media Type ID :
+[*] Product Revision : [/list][/SIZE][/B]
+[B][I][U]
+In my case this is the information::[/U][/I][/B]
+[QUOTE]----------------------------------------------------------------------------
+Unique Disc Identifier : [DVD+R-DL:RITEK-S04-066]
+----------------------------------------------------------------------------
+Disc & Book Type :       [DVD+R DL] - [DVD+R DL]
+Manufacturer Name :      [Ritek Corp.]
+Manufacturer ID :        [RITEK]
+Media Type ID :          [S04]
+Product Revision :       [066]
+Blank Disc Capacity :    [4,267,040 Sectors = 8.74 GB (8.14 GiB)]
+Recording Speeds :       [2.4x , 3.3x-8x]
+----------------------------------------------------------------------------
+[ DVD Identifier V5.2.0 ]
+----------------------------------------------------------------------------[/QUOTE]
+
+Now bring [I]Media Code Speed Edit[/I] back open and Match your Manufacturer ID + Media Type ID + Product Revision from [I]DvD Identifier[/I] inside [I]Media Code Speed Edit[/I].
+This is how it should look.
+[IMG]http://i668.photobucket.com/albums/vv46/AnAcidAlchamyProduction/MediaCodeSpeedEditandDvDIdentifer.png[/IMG]
+
+
+Now ones you have found this (and you have double checked this!!!) 
+Simply double click the line that has your matching information in [I]Media Code Speed Edit[/I]
+and a new window will appear.
+Find the one that matches your Manufacturer's ID and then these numbers D00-001     2.4x, some vary;
+some can be D00-001     2.4x others can be D01-001     2.4x but should be pretty close to that, and it should ALWAYS be the right manufacturer's ID + 2.4x 
+
+[IMG]http://i668.photobucket.com/albums/vv46/AnAcidAlchamyProduction/ChoosingNEWSpeedInMediaCodeSpeedEdit.png[/IMG]
+[B][U]
+((If your having doubt or questions, simply ask for confirmation and/or post a picture 
+that would be the easiest way for me to help you with this part))[/U][/B]
+
+Select the correct Line
+Now Click "[I]OK[/I]"
+Now Click "[I]Yes[/I]"
+Now Click "[I]Save[/I]" in Media Code Speed Edit over by "[I]Firmware Rev.[/I]"
+Now Click "[I]Yes[/I]"[B][I][U]
+(Save it in a place your going to remember)[/U][/I][/B]
+
+Close down [I][U][B]Media Code Speed Edit[/B][/U][/I] and Close down [I][U][B]DvD Identifier[/B][/U][/I] 
+[COLOR="#008000"][U]
+[B]You have now made your own specialized firmware for your own iHas Burner[/B][/U][/COLOR]
+
+[HR][/HR]
+[B][I][SIZE=5]Backing Up Stock Firmware & Flashing New Firmware[/SIZE][/I][/B]
+[HR][/HR]
+
+
+Open Up [I][U][B]EEPROM_Utility[/B][/U][/I]
+Choose your Drive at the top
+Click "[I]Backup Eeprom[/I]"
+[B][I][U](Save it in a place your going to remember)[/U][/I][/B]
+Now Close [I][U][B]EEPROM_Utility[/B][/U][/I]
+
+Open Up [B][U][I]Flash Utility[/I][/U][/B] 
+Choose your Drive at the top
+Click "[I]Read Flash[/I]"
+[B][I][U](Save it in a place your going to remember)[/U][/I][/B]
+This is your ORIGINAL FIRMWARE for your iHas Burner  THIS IS VERY IMPORTANT NOT TO LOSE
+Now click "[I]Write Flash[/I]"
+Click "[I]Yes[/I]"
+Select the Firmware that  [COLOR="#FF0000"][B]Y O U[/B] JUST MADE[/COLOR] with [B][U][I]Media Code Speed Edit[/I][/U][/B]
+Once you have Selected the firmware you made,
+Click "Write"
+Once it is done...Close [I][U][B]Flash_Utility[/B][/U][/I]
+[COLOR="#FF0000"][B][I][U][SIZE=4]
+Now RESTART YOUR COMPUTER!!![/SIZE][/U][/I][/B][/COLOR]
+
+[HR][/HR]
+[B][I][SIZE=5]Setting up ImgBurn configs[/SIZE][/I][/B]
+[HR][/HR]
+
+Once restarted...
+Open Up [I][U][B]ImgBurn[/B][/U][/I]
+Go to "[I]Tools[/I]">"[I]Settings[/I]">"[I]Write[/I]"
+UNCHECK "[I]Perform OPC Before Write[/I]"
+EVERYTHING ELSE IS DEFAULT ON THIS TAB!
+
+Now, Go to "[I]I/O[/I]"
+Go to "[I]Page 2[/I]"
+Set "[I]Buffer Size[/I]" to "[B]71[/B]" or "[B]73[/B]" (mine is 71)
+Check "[I]Enable Buffer Recovery[/I]"
+In Buffer Recovery Thresholds
+"[I]Main[/I]"  should be "[I][B]25%[/B][/I]"
+"[I]Device[/I]"  should be "[I][B]50%[/B][/I]"
+"[I]Average Disk Queue Length[/I]" should be "[B][I]1.0[/I][/B]"
+Click "[I]OK[/I]"
+[B][SIZE=4][COLOR="#FF0000"]
+!!!!!IMPORTANT!!!!![/COLOR][/SIZE][/B]
+Always, always, always Check the .DvD file that comes with your backups. 
+We are looking for the "[I]Layerbreak[/I]" Like for Borderlands 2 (my backup at least)  its 
+LayerBreak=2133520
+The "2133520" HAS TO BE INPUT HERE >> In [I]ImgBurn[/I] >> [I]Tools[/I] >> [I]Settings[/I]>> [I]Write[/I] >> and it goes in the "[I]Sector Specified[/I]" > "[I]Sector In L0[/I]" and in that box put "2133520"
+All these LayerBreaks ARE NOT THE SAME FOR EVERY GAME!! ALWAYS DOUBLE CHECK THIS!!!
+ALWAYS ALWAYS ALWAYS!!
+
+Click "[I]Write Image File to Disc[/I]"
+Select your game (Check its LayerBreak and adjust if needed in settings)
+Write Speed should be "[I]2.4x[/I]"
+Now click the little Cog Wheel with a Check mark on it, bottom right of the "[I]Settings[/I]" Box where Write Speed is located.
+Once you click the button,
+Click "[I]LITE-ON[/I]"
+[list]
+Make "Force HyperTunning" [B][I][COLOR="#FF0000"]DISABLED[/COLOR] [/I][/B] Click "[I]Change[/I]"
+[*]Make "Online HyperTunning"  [B][I][COLOR="#FF0000"]DISABLED[/COLOR] [/I][/B] Click "[I]Change[/I]"
+[*]Make "OverSpeed"  [B][I][COLOR="#FF0000"]DISABLED[/COLOR] [/I][/B] Click "[I]Change[/I]"
+[*]Make "SmartBurn" [B][I][COLOR="#008000"]ENABLED[/COLOR] [/I][/B] Click "[I]Change[/I]" 
+[*]Clear the "Clear OPC History" Set second drop down box to "Clear" then Click "[I]Change[/I]"[/list]
+[CENTER]
+[HR][/HR]
+[B][SIZE=4][COLOR="#FF0000"]!!!!!SUPER IMPORANT!!!!![/COLOR][/SIZE][/B]
+[B]ALWAYS DO THIS BEFORE EVERY BURN!!!
+Always "[I]Clear OPC History[/I]"
+Second drop down box (New Settings) "Clear" and click "Change"
+It will say "[B][I][COLOR="#008000"]Successful[/COLOR][/I][/B]"[/B]
+[B][SIZE=4][COLOR="#FF0000"]!!!!!SUPER IMPORANT!!!!!
+ALWAYS DO THIS BEFORE EVERY BURN!!!
+
+I CAN NOT STRESS THAT ENOUGH!
+BEFORE EVERY BURN CLEAR OPC HISTORY![/COLOR][/SIZE][/B] [HR][/HR][/CENTER]
+[COLOR="#008000"][B][I]
+K-Probe? Never used it, never will. 
+After this method is applied I've never had one bad burn, never had one game freeze on me, never had ANY PROBLEMS!
+K-Probing is useless and I could care less what others say.
+Friend up the street USE to use it and told me,
+Retail games sometimes get worst results then our burns, so whats the point?
+Thanks but no thanks!
+Do as you want tho :) I just dont use it personally [/I][/B][/COLOR]
+
+You have now set-up your ImgBurn, and your iHas Burner for Memorex usage.
+[B]Important Notes:[/B]
+[SIZE=1][list] Remember that your drive is now flashed for Memorex!
+[*] Your going to be saving a ton of money not using pricy verbatims
+[*] Can always revert to stock with Flash-Utility
+[*] [B][COLOR="#FF0000"]ALWAYS Clear your "OPC History" BEFORE EVERY BURN!!![/COLOR][/B][/list][/SIZE]
+
+Well congratulations you are now done and complete with everything :)
+
+Enjoy!

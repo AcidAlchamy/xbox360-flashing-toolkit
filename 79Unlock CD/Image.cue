@@ -1,0 +1,8 @@
+CDTEXTFILE "Image.cdt"
+CATALOG 22481000000;0
+FILE "Image.bin" BINARY
+  TRACK 01 AUDIO
+    TITLE "Success"
+    PERFORMER "Success"
+    FLAGS DCP
+    INDEX 01 00:00:00

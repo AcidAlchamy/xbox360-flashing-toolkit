@@ -1,0 +1,31 @@
+MTK Flash    [TAB]
+
+I/O Port -->> Your Sata CD-ROM  (BenQ)
+
+CLICK   "BenQ Unlock"
+
+
+Flashing Tasks --> Intro/Device ID
+
+Flashing Tasks --> READ
+
+
+----SAVE STOCK BENQ FIRMWARE SOMEWHERE----
+
+Click YES
+
+
+Click "Spoof Source to target"
+
+Click a few times until.....
+
+Target = Source
+
+
+IF CORRECT
+
+Click back to MTK Flash [TAB]
+
+Flashing Tasks --> "Write"
+
+Flashing Tasks --> "Outro/ATAReset"

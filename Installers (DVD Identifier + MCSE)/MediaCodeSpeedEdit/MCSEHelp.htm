@@ -1,0 +1,406 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html dir="ltr" lang="en">
+<head>
+  <title>MediaCodeSpeedEdit tool for DVD-Writers</title>
+  <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1"/>
+  <meta name="keywords" content="DVD,DVD-R,DVD+R,patch,riplock patch,riplock removed,read speed patch,speed edit,write strategy,swapping,media code,Liteon,Benq 822,Benq DW822,Benq 1620,Benq DW1620,Benq 1640,Benq DW1640,LG 4163,LG 4165,LG 4167,NEC ND-3520A,ND-3540A,NEC 3520,NEC 3540,NEC 4550,Pioneer 109,Pioneer 110,BTC,Samsung,Artec"/>
+</head>
+<body>
+  <!-- Moving -->
+
+  <div class="smallfont"><strong>MediaCodeSpeedEdit tool for DVD-Writers by ala42</strong> </div>
+  <hr style="COLOR: #d1d1e1" size="1"/>
+  MediaCodeSpeedEdit allows you to change the write speed for your media and to
+  add new media codes to your firmware by renaming an already available media code.
+  The new media code name can be entered manually or can be imported from the
+  <a href="http://dvdidentifier.cdfreaks.com/" target="_blank">DVD Identifier</a>
+  media code output to be sure that no special characters are lost. This
+  kind of media code renaming will remove the original media code name
+  from the patched firmware, so it is no longer supported by the firmware.<br><br>
+  Real adding of additional media code names would mean to shift and extend all internal
+  media code tables or patching all media code scanner for all supported firmwares,
+  which would be a quite complex task.<br><br>
+  MCSE allows strategy swapping to increase the write speed by double clicking the media code and selecting an alternative
+  write strategy from a list. Depending on the firmware this swapping is lossless, which means the media code of the choosen,
+  usually faster write strategy is not changed. On some firmwares this swapping is done by renaming the media codes,
+  so the choosen media code can not be used anymore.
+  <br><br>Also see the general <a href="http://club.cdfreaks.com/showthread.php?t=114269" target="_blank">MediaCodeSpeedEdit</a> thread and the
+  Benq/Philips
+  <a href="http://club.cdfreaks.com/showthread.php?t=124905" target="_blank">discussion</a> and
+  <a href="http://club.cdfreaks.com/showthread.php?t=124899" target="_blank">write strategy swapping result</a> threads,
+  LG
+  <a href="http://club.cdfreaks.com/showthread.php?t=133858" target="_blank">discussion</a>/<a href="http://club.cdfreaks.com/showthread.php?t=133857" target="_blank">result</a>,
+  NEC
+  <a href="http://club.cdfreaks.com/showthread.php?t=139455" target="_blank">discussion</a>/<a href="http://club.cdfreaks.com/showthread.php?t=139454" target="_blank">result</a> and
+  Pioneer
+  <a href="http://club.cdfreaks.com/showthread.php?t=153213" target="_blank">discussion</a>/<a href="http://club.cdfreaks.com/showthread.php?t=153211" target="_blank">result</a> threads
+  at CDFreaks.
+  <br>
+
+  <br><b>Warning:</b> <br>
+  
+  Using patched firmware might damage your drive and will void your warranty.
+  <br>
+  
+  The use of MediaCodeSpeedEdit is at your own risk.
+  <br>
+  <br>
+  <br><b>Key features:</b>
+  <br><font color="crimson"><b>1)</b></font> Support for <b>most LiteOn</b>, most <b>Benq</b>, <b>PHILIPS</b>, <b>HP</b>, <b>LG</b>, <b>NEC</b>, newer <b>PIONEER</b>, Cyberhome DX162D-A and a few BTC, Gigabyte, Samsung and Artec DVD writer firmwares.
+  <br><font color="crimson"><b>2)</b></font> Support for raw .bin and .hex, .cvt and Benq/Philips/LG/NEC .exe format firmwares and unscrambled LiteOn .exe flasher.
+  <br><font color="crimson"><b>3)</b></font> Adjust DVD Writing-Speed Limits.
+  <br><font color="crimson"><b>4)</b></font> Renaming of Media Codes with manually entered or imported Media Codes.
+  <br><font color="crimson"><b>5)</b></font> Text file export of Media Code and write speed tables.
+  <br><font color="crimson"><b>6)</b></font> <b>Lossless strategy swapping</b> for Benq DW822/1620/1640, NEC 3520/3540/4550 and Pioneer 109/110 type firmwares by double clicking the media code.
+  <br><font color="crimson"><b>7)</b></font> <b>DVD read speed patch</b> for Benq DW1620/1640 and LG 4163/4167 drives type firmwares allowing 16x read speed
+  <br>
+  <br>
+  <br><b>Usage:</b>
+  <br><font color="crimson"><b>1)</b></font> Download the firmware you want to modify.
+  <br><font color="crimson"><b>2)</b></font> Start MCSE.
+  <br><font color="crimson"><b>3)</b></font> Load the firmware file by clicking the <b>load button</b>.
+  <br><font color="crimson"><b>4)</b></font> To increase the read speed, simply click the <b>increase read speed checkbox</b>. A greyed out checkbox means this feature is not available for your firmware.
+  <br><font color="crimson"><b>5)</b></font> To increase the write speed, double click the media code you want to change and select the write strategy you want to use instead. This is a bit of trial and error.
+  <br><font color="crimson"><b>6)</b></font> To teach the firmware a new media code name, select an unused media code of the same media type from the list, e.g. a -R media name if your new disk is a -R media, and rename it by modifying the <b>Media Name/Ext/Rev</b> fields on the right.
+  <br><font color="crimson"><b></b></font>&nbsp; &nbsp; Instead of manually renaming, you can also import the media name by clicking the import button and following the displayed instructions.
+  <br><font color="crimson"><b></b></font>&nbsp; &nbsp; Click the <b>set button</b> when done. The original media code will not be supported by the firmware anymore.
+  <br><font color="crimson"><b>7)</b></font> With some firmwares you can directly modify the write speeds using the write speed checkboxes and clicking the <b>Set Speed button</b>. Greyed out checkboxes mean this feature is not available.
+  <br><font color="crimson"><b>8)</b></font> Save the firmware.
+  <br><font color="crimson"><b>9)</b></font> Flash the modified firmware as usual.
+  <br><font color="crimson"><b>10)</b></font> Reboot.
+  <br>
+  <br>
+  <br><b>Supported DVD writers:</b> <br>
+  Most Liteon DVD writer from LDW-401S to iHBS212 (and their Asus/Benq/Nec/Philips/Plextor/Sony clones)<br>
+  <br>
+  BENQ 1610 B8M9, B8T9, B8V9<br>
+  BENQ 1620 B7P9, B7T9, B7U9, B7V9, B7W9, 47L9, 47P9, G7P9, G7T9<br>
+  BENQ 1625 BBEA, BBFA, BBGA, BBHA, BBIA<br>
+  BENQ 1640 BSGB, BSHB, BSIB, BSKB, BSLB, BSMB, BSNB, BSOB, BSPB, BSQB, BSRB, BEFB, BEGB, BEHB<br>
+  BENQ 1650 BCDC, BCFC, BCHC, BCIC<br>
+  BENQ 1655 BCDB, BCGB, BCHB<br>
+  BENQ 1670 1.02, 1.03<br>
+  BENQ DQ60<br>
+
+  BENQ 822 B3LC<br>
+  PHILIPS DVDR1642P1 Q2.2<br>
+  PHILIPS DVDR1648P1 P1.2, P2.2-2.4<br>
+  PHILIPS DVDR1628P1 Q2.2, Q2.4<br>
+  PHILIPS DVDR1640P P3.2, P3.4-3.6, B3.2, B3.4-3.6, T3.4<br>
+  PHILIPS DVDR16LS  P1.5-P1.9<br>
+  PHILIPS DVDR885P P1.9, P2.0<br>
+  HP 400c KH27<br>
+  HP 630c AH26, CH16<br>
+  HP 640c ES04, JS04, QS12<br>
+  <br>
+  ARTEC VOM-12E48X 100A/100D<br>
+  ASUS DRW-1612BLx 1.10, DRW-1814BLx 1.10, DRW-2014x<br>
+  ASUS DRW-20B1L/LT<br>
+  ASUS DRW-22B1S/ST<br>
+  ASUS DRW-22B1LT<br>
+  BTC 1004(GigabyteGO-W040) 0251, 1008 0060, 1108 B430<br>
+  BTC 1016 A07F/M/R/A082/086/188<br>
+  Cyberhome DX162D-A 140F, 150F<br>
+  <br>
+  LG BH08LS20 1.00, 2.00<BR>
+  LG BH08NS20 EL02, 2.00<BR>
+  LG BH10NS30 EL00, 1.00<BR>
+  LG BH10LS30 1.00<BR>
+  LG BH12LS30 1.01<BR>
+  LG BH12NS30 1.01, EL00<BR>
+  LG BH12LS35 1.01<BR>
+  LG BH12NS35 1.01<BR>
+  LG BH12LS38 1.00<BR>
+  LG BH12NS38 1.00<BR>
+  LG CH08LS10 2.00<BR>
+  LG CH08NS10 2.00<BR>
+  LG CH10LS20 1.00<BR>
+  LG GA10<br>
+  LG GA11<br>
+  LG GBW-H10N GL04<br>
+  LG GE20LU10<br>
+  LG GE20LU11<br>
+  LG GE20NU11<br>
+  LG GGC-H20N 1.02-1.03<br>
+  LG GGC-H20L 1.02-1.03<br>
+  LG GGW-H10N 1.01<br>
+  LG GGW-H20N XL02-XL05<br>
+  LG GGW-H20L YL02-YL05<br>
+  LG GH20LS10 FL00-FL01<br>
+  LG GH20NS10 EL00-EL01<br>
+  LG GH20LS15 JL00<br>
+  LG GH20NS15 IL00<br>
+  LG GH22LP20/GH22NP20 1.02-1.04<br>
+  LG GH22LS30/GH22NS30 1.01-1.03<br>
+  LG GH22LS40 LL01<br>
+  LG GH22NS40 NL01<br>
+  LG GH22LS50 TL01<br>
+  LG GH22NS50 TN01<br>
+  LG GH24LS50<br>
+  LG GH24NS50<br>
+  LG GH24LS70<br>
+  LG GH24NS70<br>
+  LG GH30N<br>
+  LG GH50N B103<br>
+  LG GP08NU20<br>
+  LG GS21N SA14<br>
+  LG GS23N SB00<br>
+  LG GS30N<br>
+  LG GS50N<br>
+  LG GSA-4020/4040/4081<br>
+  LG GSA-4082 A208/A209<br>
+  LG GSA-4120 A115/A117<br>
+  LG GSA-4160 A304/A306<br>
+  LG GSA-4163 A104/A105/A106<br>
+  LG GSA-4164 1.I0<br>
+  LG GSA-4165 DL04<br>
+  LG GSA-4166 1.01<br>
+  LG GSA-4167 DJ11-DL13, DL11-DL13<br>
+  LG GSA-H10A JL02-JL05<br>
+  LG GSA-H10L LL11-LL12<br>
+  LG GSA-H10N JJ11, JL11-JL12<br>
+  LG GSA-H12N UJ12, UL02<br>
+  LG GSA-H12L VL02<br>
+  LG GSA-H20N/L<br>
+  LG GSA-H21N/L<br>
+  LG GSA-H22N/L<br>
+  LG GSA-H30L<br>
+  LG GSA-H31N<br>
+  LG GSA-H42N<br>
+  LG GSA-H42N RL01, RJ11<br>
+  LG GSA-H42L SL01<br>
+  LG GSA-H44N RB01, RB02<br>
+  LG GSA-H44L SB01, SB02<br>
+  LG GSA-H50N/L<br>
+  LG GSA-H54N/L<br>
+  LG GSA-H55N/L<br>
+  LG GSA-H58N/L<br>
+  LG GSA-H62N CL01<br>
+  LG GSA-H62L (untested)<br>
+  LG GSA-H73N<br>
+  LG GSA-S10N A101<br>
+  LG GSA-T10N TM02<br>
+  LG GSA-T11N A103<br>
+  LG GSA-T20N WP03<br>
+  LG GSA-T21N A102, A103<br>
+  LG GSA-T30N<br>
+  LG GSA-T40N JW02<br>
+  LG GSA-T50N<br>
+  LG GSA-U20N<br>
+  LG GT10N 1.06<br>
+  LG GT20N<br>
+  LG GT30N<br>
+  LG GT10N<br>
+  LG GU40N<br>
+  LG GWA-4164 1.I0, 1.05<br>
+  LG GWA-4166 1I24<br>
+  LG GX10N<br>
+  LG GX15N<br>
+  LG UH10NS20 1.00<BR>
+  LG WH08LS20 1.00<BR>
+  LG WH10LS30 1.00<BR>
+  LG WH12LS35 1.01<BR>
+<br>
+  NEC ND-1300A<br>
+  NEC ND-2500A/2510A<br>
+  NEC ND-3500A, ND-6500A<br>
+  NEC ND-3520A, ND-3540A, ND-6650A<br>
+  NEC ND-3550A, ND-3551A, ND-4550A, ND-4551A<br>
+  NEC ND-3570A, ND-4570A, ND-4571A<br>
+  NEC ND-3650A, ND-4650A<br>
+  NEC ND-6750A, ND-7550A, ND-7551A<br>
+
+  Optiarc DVD RW AD-5170A/S, AD-7170A/S, AD-7173A/S<br>
+  Optiarc DVD RW AD-5200A, 7200A/S, 7203A/S 1.01/1.05<br>
+  Optiarc DVD RW AD-5240S<br>
+  Optiarc DVD RW AD-5260S<br>
+  Optiarc DVD RW AD-5540A, AD-7540A<br>
+  Optiarc DVD RW AD-5590A, AD-7590A<br>
+  OPTIARC DVD RW AD-5630A<br>
+  OPTIARC DVD RW AD-5670A<br>
+  OPTIARC DVD RW AD-5680H<br>
+  OPTIARC DVD RW AD-5960A<br>
+  OPTIARC DVD RW AD-5960S<br>
+  Optiarc DVD RW AD-7201A 1.05<br>
+  Optiarc DVD RW AD-7220A<br>
+  Optiarc DVD RW AD-7221S<br>
+  Optiarc DVD RW AD-7230S<br>
+  Optiarc DVD RW AD-7240S<br>
+  Optiarc DVD RW AD-7241S<br>
+  Optiarc DVD RW AD-7243S<br>
+  Optiarc DVD RW AD-7260S<br>
+  Optiarc DVD RW AD-7261S<br>
+  Optiarc DVD RW AD-7263S<br>
+  Optiarc DVD RW AD-7280S<br>
+  Optiarc DVD RW AD-7633A<br>
+  Optiarc DVD RW AD-7700S<br>
+  Optiarc DVD RW AD-7703S<br>
+  Optiarc DVD RW AD-7910S<br>
+  Optiarc SONY DVD RW AW-G170A<br>
+  <br>
+  PIONEER DVR-113NP 1.01<br>
+  PIONEER DVR-213NP 1.01<br>
+  PIONEER DVD-RW DVR-109  8.57,1.58/8.58<br>
+  PIONEER DVD-RW DVR-110  1.22, 1.37/8.37, 1.39/8.39, 1.41<br>
+  PIONEER DVD-RW DVR-110D 1.22/8.22, 1.37/8.37, 1.39/8.39, 1.41<br>
+  PIONEER DVD-RW DVR-111  1.06, 1.19, 1.23, 1.29<br>
+  PIONEER DVD-RW DVR-111D 1.06, 1.19/8.19, 1.23, 8.25, 1.29/8.29<br>
+  PIONEER DVD-RW DVR-111L 8.19, 8.26/8.29<br>
+  PIONEER DVD-RW DVR-112  1.09, 1.15, 1.21, 1.24, 1.28<br>
+  PIONEER DVD-RW DVR-112D 8.06, 1.09/8.09, 1.15, 1.21/8.21, 1.22, 1.24, 8.25, 1.28<br>
+  PIONEER DVD-RW DVR-112L 8.06, 1.09/8.09, 1.15, 1.21/8.21, 1.22, 1.24, 8.25, 1.28<br>
+  PIONEER DVD-RW DVR-115  1.18, 1.22<br>
+  PIONEER DVD-RW DVR-115D 1.18, 1.22, 9.06<br>
+  PIONEER DVD-RW DVR-115L 1.18, 1.22<br>
+  PIONEER DVD-RW DVR-116  1.06, 1.09<br>
+  PIONEER DVD-RW DVR-116D 1.06, 1.09<br>
+  PIONEER DVD-RW DVR-116L 1.06, 1.09, 8.09, 1.10<br>
+  PIONEER DVD-RW DVR-117J 1.08<br>
+  PIONEER DVD-RW DVR-117DJ 1.08<br>
+  PIONEER DVD-RW DVR-117F 1.07<br>
+  PIONEER DVD-RW DVR-118L<br>
+  PIONEER DVD-RW DVR-212  1.15, 1.21/8.21, 1.22, 1.24, 8.25, 1.28<br>
+  PIONEER DVD-RW DVR-212D 1.15, 1.21, 1.22, 1.24, 1.28<br>
+  PIONEER DVD-RW DVR-212L 1.22, 1.24, 1.28<br>
+  PIONEER DVD-RW DVR-215  1.18, 1.22<br>
+  PIONEER DVD-RW DVR-215D 1.18, 1.22, 9.13<br>
+  PIONEER DVD-RW DVR-215L 1.18, 1.22<br>
+  PIONEER DVD-RW DVR-216  1.06, 1.09<br>
+  PIONEER DVD-RW DVR-216D 1.06, 1.09, 9.08<br>
+  PIONEER DVD-RW DVR-216L 1.06, 1.09, 8.09, 1.10<br>
+  PIONEER DVD-RW DVR-217J  1.08<br>
+  PIONEER DVD-RW DVR-217DJ 1.08<br>
+  PIONEER DVD-RW DVR-217L 1.07, 1.08<br>
+  PIONEER DVD-RW DVR-218L<br>
+  PIONEER DVD-RW DVR-219L<br>
+
+  PIONEER DVD-RW DVR-K05, K15, K16, K17<br>
+  <br>
+  PLEXTOR DVDR PX-750A<br>
+  PLEXTOR DVDR PX-800SA<br>
+  PLEXTOR DVDR PX-806SA<br>
+  PLEXTOR DVDR PX-810SA<br>
+  PLEXTOR DVDR PX-820SA<br>
+  PLEXTOR DVDR PX-850A<br>
+  PLEXTOR DVDR PX-870A<br>
+  PLEXTOR DVDR PX-880SA<br>
+  PLEXTOR DVDR PX-880U<br>
+  <br>
+  Samsung TS-L462D SC05<br>
+  Samsung TS-H552A<br>
+  Samsung TS-H552B TS02/04-11, TS-H552U US01/03-07, CH04<br>
+  Samsung TS-H552C (SH-W162C) TS00-10, CI00-01, TS-H552D CM2<br>
+  Samsung TS-U633F SC00<br>
+  Samsung TS-H652J KC00<br>
+  Samsung TS-H652N KC00<br>
+  Samsung TS-H653B JY00<br>
+  Samsung TS-H653L SC01<br>
+  Samsung TS-H653R SC00<br>
+  Samsung TS-H653Q SC01<br>
+  Samsung TS-H663B<br>
+  Samsung TS-T663A<br>
+
+  Samsung SH-W162D TS00, SH-W162L TS00-02, SH-W163A TS00<br>
+  Samsung SH-S162A TS02<br>
+  Samsung SH-S162L TS02-TS08, SH-S162S SB01<br>
+  Samsung SH-S182D SB00-SB06, SH-S182F SB00-SB01, SH-S182M SB00-SB05<br>
+  Samsung SH-S183A SB00-SB02, SH-S183L SB00-SB01<br>
+  Samsung SH-S202G SB00<br>
+  Samsung SH-S202H SB00, SB01, SB02<br>
+  Samsung SH-S202J SB00, SB01, SB02, SB03<br>
+  Samsung SH-S202N SB01<br>
+  Samsung SH-S203B SB00, SB01<br>
+  Samsung SH-S203N SB01<br>
+  Samsung SH-S203S TS00<br>
+  Samsung SE-S204N TS00<br>
+  Samsung SE-S204S TS00<br>
+  Samsung SH-S222A/L SB00<br>
+  Samsung SH-S223B/L SB01<br>
+  Samsung SH-S223F/Q SB00<br>
+  Samsung SE-S224Q TS00<br>
+  Samsung SE-S243D<br>
+  Samsung SN-S082D SH01, SS01<br>
+  Samsung SN-S083A/L SB00<br>
+  Samsung SN-T083A SB00<br>
+  Samsung SE-S084C<br>
+  Samsung SE-T084L TS01/TL01<br>
+  Samsung SE-T084M TS00/TD00<br>
+  Samsung SE-T084P TS00<br>
+  <br>
+  SONY DVD RW DRU-820A 1.0b<br>
+  SONY DVD RW DRU-840A SS01<br>
+  SONY DVD RW DRU-842A<br>
+  SONY DVD RW DRU-870S<br>
+  SONY DVD RW DRU-V204A<br>
+  SONY DVD RW DRU-860S/865S 1.62<br>
+  TEAC DV-W516E 1.0F<br>
+  TOSHIBA CD/DVDW SD-R5372<br>
+
+  <br><b>Supported DVD writers for DVD read speed increasing (riplock patch):</b> <br>
+  Benq 1610/1620/1625/1640/1650/1655, Philips 1640/16LS type drives<br>
+  - DVD+R/+RW-R-RW - 6.6x start/<b>16.1x</b> end/12x average<br>
+  - DVDROM-DL &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- 6.1x start/<b>14.6x</b> end/11x average<br>
+  - DVDROM-DL &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- 6.5x start/<b>15.5x</b> end/11.6x average (Benq 1640)<br>
+  <br>
+  Benq 822 type drives<br>
+  - DVD+R/+RW-R-RW - 5.1x start/<b>12.5x</b> end/9.3x average<br>
+  - DVDROM-DL  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- 4.7x start/<b>11.3x</b> end/8.5x average<br>
+  <br>
+  Liteon ATAPI iHES108/iHES208<br>
+    BD-R   DL       3.4x start/8.1x end/6.1 average<br>
+    BD-RE  DL       3.4x start/8.1x end/6.1 average<br>
+    BD-ROM DL       3.4x start/8.1x end/6.1 average<br>
+  <br>
+  LG 4163/4165/4167/H10/H12/H42/H44/H62/H66 drives<br>
+  - DVD+R/-R &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; - 6.8x start/<b>16.2x</b> end/12.2 average<br>
+  - DVD+RW/-RW/+R9 &nbsp;  - 5.2x start/<b>12x</b> end/9.5 average<br>
+  - DVDROM-DL &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; - 5.2x start/<b>12x</b> end/9.5 average<br>
+  <br>
+  LG BH08<br>
+  - BD-RE           3.4x start/8.1x end/6.1 average<br>
+  <br>
+  LG GGW-H20x/GGC-H20x<br>
+  - BD-R DL         2.6x start/6x end/4.5 average<br>
+  - BD-ROM DL       2.6x start/6x end/4.5 average<br>
+  <br>
+  PIONEER DVD-RW DVR-111/112/212 drives<br>
+  - DVD+R/-R &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; - 6.9x start/<b>16.7x</b> end/12.5 average<br>
+  - DVD+RW/-RW &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  - 5.3x start/<b>12.5x</b> end/9.4 average<br>
+  - DVD-R9/-R9 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; - 5.3x start/<b>12.6x</b> end/9.4 average<br>
+  PIONEER DVD-RW DVR-115/215 drives<br>
+  - all DVD media are read at 6.9x start, 16x max speed<br>
+  <br>
+  Riplock patch for<br>
+  - LG 4163/4165/4167/GH20/GH22xS40/GH22xS50/H10/H12/H42/H44/H62/H66<br>
+  - LG GA10/GA11/GS21/GS23/GU10/T11/T20/T21/T30/T40/T50/U10/U20<br>
+  - LG 4164/4166/GH22/H20/H21/H22/H30/H31/H50/H54/H55/H58/H73<br>
+  - LG GGC-H20x/GGW-H20x/BH08xS20/BH10xS30/BH12xS35/BH12xS38/CH08xS10/CH10xS20/UH10xS20/WH08xS20/WH10xS30/WH12xS35<br>
+  - NEC drives<br>
+  - Pioneer 109/110/111<br>
+  <br>
+  RPC1 patch for<br>
+  - ASUS DRW-1612, DRW-1814, DRW-2014<br>
+  - LG GH22/GSA-4164/4166/H2x/H3x/H5x/GT10/GT30/GU40<br>
+  - Pioneer 111/112/115/116/117/118/212/215/216/217/218/219<br>
+  - Samsung SH-S20x, SH-S22x, SH-S24x, TS-H65x, SH-S18x, SN-S082x, SE-T084x, TS-L632x<br>
+  - SONY DVD RW DRU-840A SS01<br>
+  <br>
+  RPC2 auto reset patch for<br>
+  - LG GH20x/GH22xS40/GH22xS50/GSA-E40x/H42/H44/H62/H66<br>
+  - LG GA10/GA11/GS21/GS23/GT20/GT10/T11/T20/T21/T30/T40/T50/U10/U20<br>
+  - LG GGC-H20x/GGW-H20x/BH08xS20/BH10xS30/BH12xS35/BH12xS38/CH08xS10/CH10xS20/UH10xS20/WH08xS20/WH10xS30/WH12xS35<br>
+  <br>
+  Bitset patch for<br>
+  - Pioneer DVR109/110/111/112/115/116/117/212/215/216/217/K15/K16 for +R like with Buffalo firmwares<br>
+
+
+  <br><b>Latest Version:</b>&nbsp; MediaCodeSpeedEdit V1.2.0.10, adding support for latest drives<br>
+  <br><b>Download:</b>&nbsp; <a href="http://ala42.cdfreaks.com/MCSE/MediaCodeSpeedEdit.zip" target="_blank">latest MediaCodeSpeedEdit.zip</a> &nbsp; <a href="http://home.arcor.de/ala42/MCSE_Mirror/MediaCodeSpeedEdit.zip" target="_blank">mirror</a>
+  <br><b>Download:</b>&nbsp; <a href="http://ala42.cdfreaks.com/MCSE/MediaCodeSpeedEdit_1.2.0.9.zip" target="_blank">Previous V 1.2.0.9 MediaCodeSpeedEdit.zip</a> &nbsp; <a href="http://home.arcor.de/ala42/MCSE_Mirror/MediaCodeSpeedEdit_1.2.0.9.zip" target="_blank">mirror</a>
+  <br><b>Changelog:</b>&nbsp;<a href="changelog.txt" target="_blank">changelog.txt</a>
+
+  
+
+<!-- Webspace -->
+</body>
+</html>
